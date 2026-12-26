@@ -1,0 +1,4878 @@
+{
+ "meta": {
+  "source": "C++期末真题蒸馏/期末真题分类集.md",
+  "questionCount": 190,
+  "paperCount": 8,
+  "typeCount": {
+   "X": 105,
+   "F": 15,
+   "L": 9,
+   "Y": 37,
+   "P": 24
+  }
+ },
+ "papers": [
+  {
+   "id": "23A",
+   "year": "2023",
+   "paper": "A",
+   "title": "2023—2024 学年 A 卷",
+   "groups": [
+    {
+     "type": "X",
+     "typeName": "选择题",
+     "questions": [
+      "23A-X01",
+      "23A-X02",
+      "23A-X03",
+      "23A-X04",
+      "23A-X05",
+      "23A-X06",
+      "23A-X07",
+      "23A-X08",
+      "23A-X09",
+      "23A-X10"
+     ],
+     "total": 20
+    },
+    {
+     "type": "L",
+     "typeName": "论述题",
+     "questions": [
+      "23A-L01",
+      "23A-L02",
+      "23A-L03"
+     ],
+     "total": 20
+    },
+    {
+     "type": "Y",
+     "typeName": "程序阅读题",
+     "questions": [
+      "23A-Y01",
+      "23A-Y02",
+      "23A-Y03",
+      "23A-Y04"
+     ],
+     "total": 20
+    },
+    {
+     "type": "P",
+     "typeName": "程序设计题",
+     "questions": [
+      "23A-P01",
+      "23A-P02",
+      "23A-P03"
+     ],
+     "total": 40
+    }
+   ],
+   "total": 100,
+   "count": 20
+  },
+  {
+   "id": "23B",
+   "year": "2023",
+   "paper": "B",
+   "title": "2023—2024 学年 B 卷",
+   "groups": [
+    {
+     "type": "X",
+     "typeName": "选择题",
+     "questions": [
+      "23B-X01",
+      "23B-X02",
+      "23B-X03",
+      "23B-X04",
+      "23B-X05",
+      "23B-X06",
+      "23B-X07",
+      "23B-X08",
+      "23B-X09",
+      "23B-X10"
+     ],
+     "total": 20
+    },
+    {
+     "type": "L",
+     "typeName": "论述题",
+     "questions": [
+      "23B-L01",
+      "23B-L02",
+      "23B-L03"
+     ],
+     "total": 20
+    },
+    {
+     "type": "Y",
+     "typeName": "程序阅读题",
+     "questions": [
+      "23B-Y01",
+      "23B-Y02",
+      "23B-Y03",
+      "23B-Y04"
+     ],
+     "total": 20
+    },
+    {
+     "type": "P",
+     "typeName": "程序设计题",
+     "questions": [
+      "23B-P01",
+      "23B-P02",
+      "23B-P03"
+     ],
+     "total": 40
+    }
+   ],
+   "total": 100,
+   "count": 20
+  },
+  {
+   "id": "23C",
+   "year": "2023",
+   "paper": "C",
+   "title": "2023—2024 学年 C 卷",
+   "groups": [
+    {
+     "type": "X",
+     "typeName": "选择题",
+     "questions": [
+      "23C-X01",
+      "23C-X02",
+      "23C-X03",
+      "23C-X04",
+      "23C-X05",
+      "23C-X06",
+      "23C-X07",
+      "23C-X08",
+      "23C-X09",
+      "23C-X10"
+     ],
+     "total": 20
+    },
+    {
+     "type": "L",
+     "typeName": "论述题",
+     "questions": [
+      "23C-L01",
+      "23C-L02",
+      "23C-L03"
+     ],
+     "total": 20
+    },
+    {
+     "type": "Y",
+     "typeName": "程序阅读题",
+     "questions": [
+      "23C-Y01",
+      "23C-Y02",
+      "23C-Y03",
+      "23C-Y04"
+     ],
+     "total": 20
+    },
+    {
+     "type": "P",
+     "typeName": "程序设计题",
+     "questions": [
+      "23C-P01",
+      "23C-P02",
+      "23C-P03"
+     ],
+     "total": 40
+    }
+   ],
+   "total": 100,
+   "count": 20
+  },
+  {
+   "id": "24A",
+   "year": "2024",
+   "paper": "A",
+   "title": "2024—2025 学年 A 卷",
+   "groups": [
+    {
+     "type": "X",
+     "typeName": "选择题",
+     "questions": [
+      "24A-X01",
+      "24A-X02",
+      "24A-X03",
+      "24A-X04",
+      "24A-X05",
+      "24A-X06",
+      "24A-X07",
+      "24A-X08",
+      "24A-X09",
+      "24A-X10",
+      "24A-X11",
+      "24A-X12",
+      "24A-X13",
+      "24A-X14",
+      "24A-X15"
+     ],
+     "total": 15
+    },
+    {
+     "type": "F",
+     "typeName": "填空题",
+     "questions": [
+      "24A-F01",
+      "24A-F02",
+      "24A-F03"
+     ],
+     "total": 20
+    },
+    {
+     "type": "Y",
+     "typeName": "程序阅读题",
+     "questions": [
+      "24A-Y01",
+      "24A-Y02",
+      "24A-Y03",
+      "24A-Y04",
+      "24A-Y05"
+     ],
+     "total": 30
+    },
+    {
+     "type": "P",
+     "typeName": "程序设计题",
+     "questions": [
+      "24A-P01",
+      "24A-P02",
+      "24A-P03"
+     ],
+     "total": 35
+    }
+   ],
+   "total": 100,
+   "count": 26
+  },
+  {
+   "id": "24B",
+   "year": "2024",
+   "paper": "B",
+   "title": "2024—2025 学年 B 卷",
+   "groups": [
+    {
+     "type": "X",
+     "typeName": "选择题",
+     "questions": [
+      "24B-X01",
+      "24B-X02",
+      "24B-X03",
+      "24B-X04",
+      "24B-X05",
+      "24B-X06",
+      "24B-X07",
+      "24B-X08",
+      "24B-X09",
+      "24B-X10",
+      "24B-X11",
+      "24B-X12",
+      "24B-X13",
+      "24B-X14",
+      "24B-X15"
+     ],
+     "total": 15
+    },
+    {
+     "type": "F",
+     "typeName": "填空题",
+     "questions": [
+      "24B-F01",
+      "24B-F02",
+      "24B-F03"
+     ],
+     "total": 20
+    },
+    {
+     "type": "Y",
+     "typeName": "程序阅读题",
+     "questions": [
+      "24B-Y01",
+      "24B-Y02",
+      "24B-Y03",
+      "24B-Y04",
+      "24B-Y05"
+     ],
+     "total": 30
+    },
+    {
+     "type": "P",
+     "typeName": "程序设计题",
+     "questions": [
+      "24B-P01",
+      "24B-P02",
+      "24B-P03"
+     ],
+     "total": 35
+    }
+   ],
+   "total": 100,
+   "count": 26
+  },
+  {
+   "id": "24C",
+   "year": "2024",
+   "paper": "C",
+   "title": "2024—2025 学年 C 卷",
+   "groups": [
+    {
+     "type": "X",
+     "typeName": "选择题",
+     "questions": [
+      "24C-X01",
+      "24C-X02",
+      "24C-X03",
+      "24C-X04",
+      "24C-X05",
+      "24C-X06",
+      "24C-X07",
+      "24C-X08",
+      "24C-X09",
+      "24C-X10",
+      "24C-X11",
+      "24C-X12",
+      "24C-X13",
+      "24C-X14",
+      "24C-X15"
+     ],
+     "total": 15
+    },
+    {
+     "type": "F",
+     "typeName": "填空题",
+     "questions": [
+      "24C-F01",
+      "24C-F02",
+      "24C-F03"
+     ],
+     "total": 18
+    },
+    {
+     "type": "Y",
+     "typeName": "程序阅读题",
+     "questions": [
+      "24C-Y01",
+      "24C-Y02",
+      "24C-Y03",
+      "24C-Y04",
+      "24C-Y05"
+     ],
+     "total": 30
+    },
+    {
+     "type": "P",
+     "typeName": "程序设计题",
+     "questions": [
+      "24C-P01",
+      "24C-P02",
+      "24C-P03"
+     ],
+     "total": 35
+    }
+   ],
+   "total": 98,
+   "count": 26
+  },
+  {
+   "id": "25A",
+   "year": "2025",
+   "paper": "A",
+   "title": "2025—2026 学年 A 卷",
+   "groups": [
+    {
+     "type": "X",
+     "typeName": "选择题",
+     "questions": [
+      "25A-X01",
+      "25A-X02",
+      "25A-X03",
+      "25A-X04",
+      "25A-X05",
+      "25A-X06",
+      "25A-X07",
+      "25A-X08",
+      "25A-X09",
+      "25A-X10",
+      "25A-X11",
+      "25A-X12",
+      "25A-X13",
+      "25A-X14",
+      "25A-X15"
+     ],
+     "total": 15
+    },
+    {
+     "type": "F",
+     "typeName": "填空题",
+     "questions": [
+      "25A-F01",
+      "25A-F02",
+      "25A-F03"
+     ],
+     "total": 16
+    },
+    {
+     "type": "Y",
+     "typeName": "程序阅读题",
+     "questions": [
+      "25A-Y01",
+      "25A-Y02",
+      "25A-Y03",
+      "25A-Y04",
+      "25A-Y05"
+     ],
+     "total": 30
+    },
+    {
+     "type": "P",
+     "typeName": "程序设计题",
+     "questions": [
+      "25A-P01",
+      "25A-P02",
+      "25A-P03"
+     ],
+     "total": 39
+    }
+   ],
+   "total": 100,
+   "count": 26
+  },
+  {
+   "id": "25B",
+   "year": "2025",
+   "paper": "B",
+   "title": "2025—2026 学年 B 卷",
+   "groups": [
+    {
+     "type": "X",
+     "typeName": "选择题",
+     "questions": [
+      "25B-X01",
+      "25B-X02",
+      "25B-X03",
+      "25B-X04",
+      "25B-X05",
+      "25B-X06",
+      "25B-X07",
+      "25B-X08",
+      "25B-X09",
+      "25B-X10",
+      "25B-X11",
+      "25B-X12",
+      "25B-X13",
+      "25B-X14",
+      "25B-X15"
+     ],
+     "total": 15
+    },
+    {
+     "type": "F",
+     "typeName": "填空题",
+     "questions": [
+      "25B-F01",
+      "25B-F02",
+      "25B-F03"
+     ],
+     "total": 16
+    },
+    {
+     "type": "Y",
+     "typeName": "程序阅读题",
+     "questions": [
+      "25B-Y01",
+      "25B-Y02",
+      "25B-Y03",
+      "25B-Y04",
+      "25B-Y05"
+     ],
+     "total": 30
+    },
+    {
+     "type": "P",
+     "typeName": "程序设计题",
+     "questions": [
+      "25B-P01",
+      "25B-P02",
+      "25B-P03"
+     ],
+     "total": 39
+    }
+   ],
+   "total": 100,
+   "count": 26
+  }
+ ],
+ "questions": [
+  {
+   "id": "23A-X01",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 1,
+   "score": 2,
+   "stem": "面向对象程序设计相比结构化程序设计，说法不正确的是（ ）",
+   "options": {
+    "A": "有效控制软件的复杂性",
+    "B": "提高了软件的生产率",
+    "C": "能更自然地表示现实世界的实体和问题",
+    "D": "通过定义函数实现代码复用"
+   },
+   "answer": "D",
+   "explanation": "通过定义函数实现代码复用是结构化程序设计的复用方式，OOP 主要通过类/继承实现复用",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K02"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23A-X02",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 2,
+   "score": 2,
+   "stem": "函数 func 内有一局部变量 a，与全局变量 a 同名，在函数 func 内正确访问全局变量 a 的语句是（ ）",
+   "options": {
+    "A": "`::a;`",
+    "B": "`:a;`",
+    "C": "`:::a;`",
+    "D": "`a;`"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K04"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23A-X03",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 3,
+   "score": 2,
+   "stem": "`int a[4]={1,2,3,4};`，则 `const int* p = a;` 说法正确的是（ ）",
+   "options": {
+    "A": "不能通过 p 修改数组元素，但 p 可以指向另一个 int 数组",
+    "B": "可以通过 p 修改数组元素，但 p 不能指向另一个 int 数组",
+    "C": "既不能修改元素，p 也不能指向另一个数组",
+    "D": "既可以修改元素，p 也可以指向另一个数组"
+   },
+   "answer": "A",
+   "explanation": "指向常量的指针",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K05"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23A-X04",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 4,
+   "score": 2,
+   "stem": "声明类时，说法正确的是（ ）",
+   "options": {
+    "A": "可以直接给数据成员赋初值",
+    "B": "成员默认是公有的",
+    "C": "public、private、protected 可以任意顺序出现",
+    "D": "私有成员可通过对象名访问"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K11"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23A-X05",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 5,
+   "score": 2,
+   "stem": "关于友元的描述中，错误的是（ ）",
+   "options": {
+    "A": "友元函数破坏封装性，尽量少用",
+    "B": "友元函数可直接访问私有成员",
+    "C": "类 A 是类 B 的友元，类 B 是类 C 的友元，则 A 也是类 C 的友元",
+    "D": "友元类中的所有成员函数都是友元函数"
+   },
+   "answer": "C",
+   "explanation": "友元关系不可传递",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K21"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23A-X06",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 6,
+   "score": 2,
+   "stem": "关于 C++ 异常处理，说法正确的是（ ）",
+   "options": {
+    "A": "try 块和 catch 块可以单独使用",
+    "B": "catch 块后的括号中，可以没有参数名",
+    "C": "不在 try 块中的异常语句也能被 catch 处理",
+    "D": "unsigned int 类型的异常值能被 int 类型的 catch 块捕获"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K49"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23A-X07",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 7,
+   "score": 2,
+   "stem": "关于 Windows API，说法错误的是（ ）",
+   "options": {
+    "A": "变量命名采用匈牙利命名法",
+    "B": "数据类型名全部大写",
+    "C": "入口函数为 WinMain",
+    "D": "资源文件集成到源代码中编译"
+   },
+   "answer": "D",
+   "explanation": "资源文件独立编译后链接",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K54"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23A-X08",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 8,
+   "score": 2,
+   "stem": "MFC 中，CButton、CEdit、CList 等控件类的直接基类为（ ）",
+   "options": {
+    "A": "CObject",
+    "B": "CWnd",
+    "C": "CView",
+    "D": "CDialog"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K56"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23A-X09",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 9,
+   "score": 2,
+   "stem": "MFC 对话框程序中，将编辑框控件中的内容传给对应数据成员的语句是（ ）",
+   "options": {
+    "A": "`UpdateData(FALSE);`",
+    "B": "`UpdateData(TRUE);`",
+    "C": "`TransferData(FALSE);`",
+    "D": "`TransferData(TRUE);`"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K62"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23A-X10",
+   "year": "23",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 10,
+   "score": 2,
+   "stem": "MFC 文档视图结构中，对 View 类 OnDraw 方法说法错误的是（ ）",
+   "options": {
+    "A": "可通过 CDC 指针 pDC 调用 Ellipse 画正圆形",
+    "B": "可调用 Rectangle 画矩形",
+    "C": "可调用 Rectangle 画正方形",
+    "D": "可调用 Triangle 画三角形"
+   },
+   "answer": "D",
+   "explanation": "CDC 没有 Triangle 方法",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K59",
+    "K66"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23B-X01",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 1,
+   "score": 2,
+   "stem": "关于 C++，说法不正确的是（ ）",
+   "options": {
+    "A": "运行效率比汇编快 10%~20%",
+    "B": "增加了行注释符 `//`",
+    "C": "既支持结构化程序设计，也支持面向对象程序设计",
+    "D": "全面兼容 C"
+   },
+   "answer": "A",
+   "explanation": "C++ 运行效率一般比汇编/低级语言低，而非更快",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K01"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23B-X02",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 2,
+   "score": 2,
+   "stem": "命名空间 `namespace ns{int a;}`，能正确访问 ns 内变量 a 的是（ ）",
+   "options": {
+    "A": "`::a;`",
+    "B": "`ns:a;`",
+    "C": "`ns:::a;`",
+    "D": "`ns::a;`"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K04"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23B-X03",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 3,
+   "score": 2,
+   "stem": "`int a[4]={1,2,3,4};`，则 `int* const p = a;` 说法正确的是（ ）",
+   "options": {
+    "A": "不能通过 p 修改元素，但 p 可指向另一个数组",
+    "B": "可以通过 p 修改元素，但 p 不能指向另一个数组",
+    "C": "既不能修改元素，p 也不能指向另一个数组",
+    "D": "既可以修改元素，p 也可以指向另一个数组"
+   },
+   "answer": "B",
+   "explanation": "常量指针",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K05"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23B-X04",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 4,
+   "score": 2,
+   "stem": "声明类时，说法正确的是（ ）",
+   "options": {
+    "A": "可以直接给数据成员赋初值",
+    "B": "成员默认是公有的",
+    "C": "public、private、protected 可以按任意顺序出现",
+    "D": "私有成员可通过对象名访问"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K11"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23B-X05",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 5,
+   "score": 2,
+   "stem": "关于友元的描述中，错误的是（ ）",
+   "options": {
+    "A": "友元函数可以访问该类的私有数据成员",
+    "B": "一个类的友元类中的成员函数都是这个类的友元函数",
+    "C": "友元可以提高程序的运行效率",
+    "D": "类 A 为类 B 的友元，所以类 B 也是类 A 的友元"
+   },
+   "answer": "D",
+   "explanation": "友元关系单向、不可交换",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K21"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23B-X06",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 6,
+   "score": 2,
+   "stem": "关于 C++ 异常处理，说法错误的是（ ）",
+   "options": {
+    "A": "被检测的函数或语句必须放在 try 块中，否则不起作用",
+    "B": "try-catch 块中必须有花括号括起来的复合语句",
+    "C": "try 块和 catch 块可以单独使用",
+    "D": "catch 只检查所捕获异常信息的类型，不检查它们的值"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K49"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23B-X07",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 7,
+   "score": 2,
+   "stem": "Windows 编程中引入资源的好处，说法不正确的是（ ）",
+   "options": {
+    "A": "降低内存需求",
+    "B": "便于统一管理和重复利用",
+    "C": "有利于软件的国际化",
+    "D": "修改资源需要重新编译程序的源代码"
+   },
+   "answer": "D",
+   "explanation": "修改资源无需重新编译源代码",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K55"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23B-X08",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 8,
+   "score": 2,
+   "stem": "MFC 中，CPen、CBrush、CFont 的直接基类为（ ）",
+   "options": {
+    "A": "CDC",
+    "B": "CObject",
+    "C": "CGdiObject",
+    "D": "GDI"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K58"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23B-X09",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 9,
+   "score": 2,
+   "stem": "以下 MFC 通用对话框类中，属于非模态对话框的是（ ）",
+   "options": {
+    "A": "CColorDialog",
+    "B": "CFindReplaceDialog",
+    "C": "CFileDialog",
+    "D": "CFontDialog"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K63"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23B-X10",
+   "year": "23",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 10,
+   "score": 2,
+   "stem": "MFC 文档视图结构中，对 View 类 OnDraw 方法说法错误的是（ ）",
+   "options": {
+    "A": "可通过 CDC 指针调用 Triangle 画三角形",
+    "B": "可调用 Rectangle 画矩形",
+    "C": "可调用 Rectangle 画正方形",
+    "D": "可调用 Ellipse 画正圆形"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K59",
+    "K66"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23C-X01",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 1,
+   "score": 2,
+   "stem": "关于 C++，说法错误的是（ ）",
+   "options": {
+    "A": "全面兼容 C",
+    "B": "增加了行注释符 `//`",
+    "C": "通过定义函数实现代码复用",
+    "D": "运行效率比汇编慢 10%~20%"
+   },
+   "answer": "C",
+   "explanation": "本题标准答案为 C",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K01"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23C-X02",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 2,
+   "score": 2,
+   "stem": "在类内声明成员函数、类外定义时，需要用的类名限定符为（ ）",
+   "options": {
+    "A": "`::`",
+    "B": "`:`",
+    "C": "`.`",
+    "D": "`->`"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K12"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23C-X03",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 3,
+   "score": 2,
+   "stem": "`int a[4]={1,2,3,4};`，则 `const int* const p = a;` 说法正确的是（ ）",
+   "options": {
+    "A": "不能通过 p 修改元素，但 p 可指向另一个数组",
+    "B": "可以通过 p 修改元素，但 p 不能指向另一个数组",
+    "C": "既不能修改元素，p 也不能指向另一个数组",
+    "D": "既可以修改元素，p 也可以指向另一个数组"
+   },
+   "answer": "C",
+   "explanation": "指向常量的常量指针",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K05"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23C-X04",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 4,
+   "score": 2,
+   "stem": "对于类的构造函数，说法正确的是（ ）",
+   "options": {
+    "A": "可以直接给数据成员赋初值",
+    "B": "成员默认是私有的",
+    "C": "构造函数不能重载",
+    "D": "私有成员可通过对象名访问"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K13",
+    "K11"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23C-X05",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 5,
+   "score": 2,
+   "stem": "关于友元的描述中，错误的是（ ）",
+   "options": {
+    "A": "友元函数可以访问该类的私有数据成员",
+    "B": "一个类的友元类中的成员函数都是这个类的友元函数",
+    "C": "友元可以提高程序的运行效率",
+    "D": "类与类之间的友元关系可以继承"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K21"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23C-X06",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 6,
+   "score": 2,
+   "stem": "关于 C++ 异常处理，说法错误的是（ ）",
+   "options": {
+    "A": "被检测的函数或语句即使不在 try 块中，也能起作用",
+    "B": "try-catch 块中必须有花括号括起来的复合语句",
+    "C": "try 块和 catch 块不能单独使用",
+    "D": "unsigned int 类型的异常值不能被 int 类型的 catch 块捕获"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K49"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23C-X07",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 7,
+   "score": 2,
+   "stem": "微软对 Windows API 和 MFC 的变量命名规则为（ ）",
+   "options": {
+    "A": "匈牙利命名法",
+    "B": "西班牙命名法",
+    "C": "葡萄牙命名法",
+    "D": "微软命名法"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K54"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23C-X08",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 8,
+   "score": 2,
+   "stem": "MFC 文档视图程序中，CMainFrame 的直接基类为（ ）",
+   "options": {
+    "A": "CFrame",
+    "B": "CMain",
+    "C": "CFrameWnd",
+    "D": "CWnd"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K56"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23C-X09",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 9,
+   "score": 2,
+   "stem": "以下 MFC 通用对话框类中，不属于模态对话框的是（ ）",
+   "options": {
+    "A": "CColorDialog",
+    "B": "CFindReplaceDialog",
+    "C": "CFileDialog",
+    "D": "CFontDialog"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K63"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "23C-X10",
+   "year": "23",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 10,
+   "score": 2,
+   "stem": "MFC 文档视图结构中，对 View 类 OnDraw 方法说法错误的是（ ） ### 1.2 2024 年试卷（每题 1 分，共 15 分）",
+   "options": {
+    "A": "可通过 CDC 指针调用 Ellipse 画椭圆形",
+    "B": "可调用 Rectangle 画矩形",
+    "C": "可调用 Rectangle 画正方形",
+    "D": "可调用 Circle 画正圆形"
+   },
+   "answer": "D",
+   "explanation": "CDC 没有 Circle 方法",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K59",
+    "K66"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X01",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 1,
+   "score": 1,
+   "stem": "不属于类的成员函数的是（ ）",
+   "options": {
+    "A": "静态成员函数",
+    "B": "友元函数",
+    "C": "构造函数",
+    "D": "析构函数"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K11",
+    "K13",
+    "K14",
+    "K21"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X02",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 2,
+   "score": 1,
+   "stem": "函数 `int FA(int, double)` 不可与下列哪个函数构成重载？（ ）",
+   "options": {
+    "A": "`int FA(int,int,int)`",
+    "B": "`double FA(int,int)`",
+    "C": "`double FA(double,double)`",
+    "D": "`double FA(int,double)`"
+   },
+   "answer": "D",
+   "explanation": "仅返回类型不同不能重载",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K07"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X03",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 3,
+   "score": 1,
+   "stem": "下列函数参数默认值定义错误的是（ ）",
+   "options": {
+    "A": "`Fun(int x,int y=0)`",
+    "B": "`Fun(int x=100)`",
+    "C": "`Fun(int x=0,int y)`",
+    "D": "`Fun(int x=f())`（假设 f() 已定义）"
+   },
+   "answer": "C",
+   "explanation": "默认参数必须从右往左连续",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K08"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X04",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 4,
+   "score": 1,
+   "stem": "在派生类构造函数的初始化列表中不能包含（ ）",
+   "options": {
+    "A": "基类的构造函数",
+    "B": "基类的对象成员的初始化",
+    "C": "派生类对象成员的初始化",
+    "D": "派生类中一般数据成员的初始化"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K26"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24A-X05",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 5,
+   "score": 1,
+   "stem": "类的定义 `class F{int zo};`，则成员 zo 是类 F 的（ ）",
+   "options": {
+    "A": "公有数据成员",
+    "B": "私有成员函数",
+    "C": "私有数据成员",
+    "D": "受保护数据成员"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K11"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X06",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 6,
+   "score": 1,
+   "stem": "在 C++ 中，实现动态绑定必须使用（ ）调用虚函数。",
+   "options": {
+    "A": "类名",
+    "B": "基类对象",
+    "C": "派生类对象",
+    "D": "基类指针或引用"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K31"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X07",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 7,
+   "score": 1,
+   "stem": "类模板的使用实际上是将类模板实例化成一个（ ）",
+   "options": {
+    "A": "函数",
+    "B": "对象",
+    "C": "类",
+    "D": "抽象类"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K42"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X08",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 8,
+   "score": 1,
+   "stem": "`stu a(5), b[2], *p[5];` 调用构造函数的次数为（ ）",
+   "options": {
+    "A": "3",
+    "B": "5",
+    "C": "7",
+    "D": "8"
+   },
+   "answer": "A",
+   "explanation": "1 + 2 + 0 = 3，指针数组不调用构造函数",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K16"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24A-X09",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 9,
+   "score": 1,
+   "stem": "以下哪个类不是从 exception 类派生而来的（ ）",
+   "options": {
+    "A": "bad_typeid",
+    "B": "bad_cast",
+    "C": "error",
+    "D": "out_of_range"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K52"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X10",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 10,
+   "score": 1,
+   "stem": "要进行文件输出，除 iostream.h 外还要包含头文件（ ）",
+   "options": {
+    "A": "fstream.h",
+    "B": "ifstream.h",
+    "C": "ostream.h",
+    "D": "cstdio.h"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K45"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X11",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 11,
+   "score": 1,
+   "stem": "函数模板 `template <class T> T square(T x){return x*x;}` 中 T 是（ ）",
+   "options": {
+    "A": "函数形参",
+    "B": "函数实参",
+    "C": "模板形参",
+    "D": "模板实参"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K41"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X12",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 12,
+   "score": 1,
+   "stem": "实现运行时的多态性要使用（ ）",
+   "options": {
+    "A": "重载函数",
+    "B": "虚函数",
+    "C": "析构函数",
+    "D": "构造函数"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K30",
+    "K31"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X13",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 13,
+   "score": 1,
+   "stem": "定义析构函数时应注意（ ）",
+   "options": {
+    "A": "其名与类名完全相同",
+    "B": "返回类型是 void",
+    "C": "无形参，也不可重载",
+    "D": "函数体中必须有 delete 语句"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K14"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24A-X14",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 14,
+   "score": 1,
+   "stem": "下面哪个控件不属于 CButton 类（ ）",
+   "options": {
+    "A": "CheckBox",
+    "B": "RadioButton",
+    "C": "EditBox",
+    "D": "Button"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K57"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "24A-X15",
+   "year": "24",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 15,
+   "score": 1,
+   "stem": "下面对静态数据成员的叙述中，正确的是（ ）",
+   "options": {
+    "A": "可以在类体内进行初始化",
+    "B": "不可以被类的对象调用",
+    "C": "不能受 private 控制符的作用",
+    "D": "可以直接用类名调用"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K17"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X01",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 1,
+   "score": 1,
+   "stem": "关于构造函数的说法不正确的是（ ）",
+   "options": {
+    "A": "名字和类的名字一样",
+    "B": "定义类对象时自动执行",
+    "C": "无任何返回值类型",
+    "D": "有且只有一个"
+   },
+   "answer": "D",
+   "explanation": "构造函数可以重载",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K13"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X02",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 2,
+   "score": 1,
+   "stem": "函数 `int FA(double, double)` 不可与下列哪个函数构成重载？（ ）",
+   "options": {
+    "A": "`int FA(double)`",
+    "B": "`double FA(int,int)`",
+    "C": "`double FA(double,double)`",
+    "D": "`double FA(int,double)`"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K07"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X03",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 3,
+   "score": 1,
+   "stem": "下列函数参数默认值定义错误的是（ ）",
+   "options": {
+    "A": "`Fun(int a,int b=10)`",
+    "B": "`Fun(int a=0,int b)`",
+    "C": "`Fun(int a=20)`",
+    "D": "`Fun(int a=g())`（假设 g() 已定义）"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K08"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X04",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 4,
+   "score": 1,
+   "stem": "类的实例化是指（ ）",
+   "options": {
+    "A": "定义类",
+    "B": "指明具体类",
+    "C": "创建类的对象",
+    "D": "调用类的成员"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K03"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "24B-X05",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 5,
+   "score": 1,
+   "stem": "派生类的成员函数不能直接访问基类中的（ ）",
+   "options": {
+    "A": "公有成员",
+    "B": "私有成员",
+    "C": "受保护成员和私有成员",
+    "D": "受保护成员"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K23"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24B-X06",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 6,
+   "score": 1,
+   "stem": "抽象类应含有（ ）",
+   "options": {
+    "A": "至多一个虚函数",
+    "B": "至少一个纯虚函数",
+    "C": "至少一个虚函数",
+    "D": "至多一个纯虚函数"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K32"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X07",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 7,
+   "score": 1,
+   "stem": "类模板的模板参数（ ）",
+   "options": {
+    "A": "可以作为数据成员的类型",
+    "B": "可以作为成员函数的返回值类型",
+    "C": "可作为成员函数的参数类型",
+    "D": "以上三种均可"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K43"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X08",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 8,
+   "score": 1,
+   "stem": "`stu m(5), n[3], *p[5];` 调用构造函数的次数为（ ）",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "9"
+   },
+   "answer": "B",
+   "explanation": "1 + 3 + 0 = 4",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K16"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24B-X09",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 9,
+   "score": 1,
+   "stem": "以下哪个不是关键字后面可以使用的异常类型（ ）",
+   "options": {
+    "A": "int、char、float、bool",
+    "B": "指针、数组和字符串",
+    "C": "void",
+    "D": "类"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K50"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X10",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 10,
+   "score": 1,
+   "stem": "使用 ofstream 定义文件流并链接文件时，文件默认打开方式为（ ）",
+   "options": {
+    "A": "ios::in",
+    "B": "ios::out",
+    "C": "ios::trunk",
+    "D": "ios::binary"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K46"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X11",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 11,
+   "score": 1,
+   "stem": "下面哪个控件不属于 CButton 类（ ）",
+   "options": {
+    "A": "ComboBox",
+    "B": "RadioButton",
+    "C": "CheckBox",
+    "D": "Button"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K57"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "24B-X12",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 12,
+   "score": 1,
+   "stem": "通过运算符重载，可以改变运算符原有的（ ）",
+   "options": {
+    "A": "操作数个数",
+    "B": "操作数类型",
+    "C": "优先级",
+    "D": "结合性"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K35"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X13",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 13,
+   "score": 1,
+   "stem": "派生类构造函数的成员初始化列表中，不能包含的是（ ）",
+   "options": {
+    "A": "基类的构造函数",
+    "B": "基类中子对象的初始化",
+    "C": "派生类中子对象的初始化",
+    "D": "派生类中一般数据成员的初始化"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K26"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24B-X14",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 14,
+   "score": 1,
+   "stem": "假定 Bclass 为一个类，其复制构造函数的声明语句为（ ）",
+   "options": {
+    "A": "`Bclass(Bclass x)`",
+    "B": "`Bclass &(Bclass X)`",
+    "C": "`Bclass(Bclass *x)`",
+    "D": "`Bclass(Bclass &x)`"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K15"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-X15",
+   "year": "24",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 15,
+   "score": 1,
+   "stem": "下面对静态数据成员的叙述中，正确的是（ ）",
+   "options": {
+    "A": "不可以被类的对象调用",
+    "B": "是类的所有对象共享的数据",
+    "C": "不能受 private 控制符的作用",
+    "D": "不可以直接用类名调用"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K17"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X01",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 1,
+   "score": 1,
+   "stem": "C++ 支持面向对象程序设计的四个要素是（ ）",
+   "options": {
+    "A": "抽象性、可读性、继承性、多态性",
+    "B": "封装性、继承性、多态性、抽象性",
+    "C": "封装性、继承性、多态性、传递性",
+    "D": "继承性、多态性、友元性、抽象性"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K02"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "24C-X02",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 2,
+   "score": 1,
+   "stem": "静态成员函数没有（ ）",
+   "options": {
+    "A": "返回值",
+    "B": "指针参数",
+    "C": "this 指针",
+    "D": "返回值类型"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K18"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X03",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 3,
+   "score": 1,
+   "stem": "下列运算符中，不能重载的是（ ）",
+   "options": {
+    "A": "`!`",
+    "B": "`sizeof`",
+    "C": "`new`",
+    "D": "`<=`"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K35"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X04",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 4,
+   "score": 1,
+   "stem": "在 C++ 中，类与类之间的继承关系具有（ ）",
+   "options": {
+    "A": "自反性",
+    "B": "对称性",
+    "C": "传递性",
+    "D": "反对称性"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K22"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X05",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 5,
+   "score": 1,
+   "stem": "类的定义 `class M{float a};`，则成员 a 是类 M 的（ ）",
+   "options": {
+    "A": "公有数据成员",
+    "B": "私有成员函数",
+    "C": "受保护数据成员",
+    "D": "私有数据成员"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K11"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X06",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 6,
+   "score": 1,
+   "stem": "下列函数中，可以定义为虚函数的是（ ）",
+   "options": {
+    "A": "全局函数",
+    "B": "构造函数",
+    "C": "友元函数",
+    "D": "非静态成员函数"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K31"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X07",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 7,
+   "score": 1,
+   "stem": "类模板的参数（ ）",
+   "options": {
+    "A": "可以有多个",
+    "B": "不能有内置数据类型",
+    "C": "可以是 0 个",
+    "D": "不能赋初值"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K42"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X08",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 8,
+   "score": 1,
+   "stem": "`stu a(2), b[4], *p[5];` 调用构造函数的次数为（ ）",
+   "options": {
+    "A": "5",
+    "B": "3",
+    "C": "6",
+    "D": "11"
+   },
+   "answer": "C",
+   "explanation": "按原卷答案为 C/6；按语义 `1+4+0=5` 应为 A，疑为答案卷笔误",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K16"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24C-X09",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 9,
+   "score": 1,
+   "stem": "以下哪个不是关键字后面可以使用的异常类型（ ）",
+   "options": {
+    "A": "int、char、float、bool",
+    "B": "void",
+    "C": "指针、数组和字符串",
+    "D": "结构体和类"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K50"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X10",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 10,
+   "score": 1,
+   "stem": "当使用 ofstream 定义一个文件流并链接文件时，默认打开方式为（ ）",
+   "options": {
+    "A": "ios::trunk",
+    "B": "ios::in",
+    "C": "ios::out",
+    "D": "ios::binary"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K46"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X11",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 11,
+   "score": 1,
+   "stem": "函数模板 `template <class T> T cube(T x){return x*x*x;}` 中 T 是（ ）",
+   "options": {
+    "A": "函数形参",
+    "B": "模板形参",
+    "C": "函数实参",
+    "D": "模板实参"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K41"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X12",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 12,
+   "score": 1,
+   "stem": "实现运行时的多态性要使用（ ）",
+   "options": {
+    "A": "重载函数",
+    "B": "构造函数",
+    "C": "析构函数",
+    "D": "虚函数"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K30",
+    "K31"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X13",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 13,
+   "score": 1,
+   "stem": "派生类构造函数的成员初始化列表中，不能包含的是（ ）",
+   "options": {
+    "A": "派生类中子对象的初始化",
+    "B": "派生类中一般数据成员的初始化",
+    "C": "基类的构造函数",
+    "D": "基类中子对象的初始化"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K26"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24C-X14",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 14,
+   "score": 1,
+   "stem": "假定 Aclass 为一个类，其复制构造函数的声明语句为（ ）",
+   "options": {
+    "A": "`Aclass(Aclass &x)`",
+    "B": "`Aclass(Aclass x)`",
+    "C": "`Aclass &(Aclass X)`",
+    "D": "`Aclass(Aclass *x)`"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K15"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-X15",
+   "year": "24",
+   "paper": "C",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 15,
+   "score": 1,
+   "stem": "下面对静态数据成员的叙述中，正确的是（ ） ### 1.3 2025 年试卷（每题 1 分，共 15 分）",
+   "options": {
+    "A": "类的不同对象有不同的静态数据成员值",
+    "B": "类的每个对象都有自己的静态数据成员",
+    "C": "静态数据成员是类的所有对象共享的数据",
+    "D": "静态数据成员不能通过类的对象调用"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K17"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-X01",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 1,
+   "score": 1,
+   "stem": "面向对象程序设计将数据与（ ）放在一起，作为相互依存、不可分割的整体来处理。",
+   "options": {
+    "A": "对数据的操作",
+    "B": "信息",
+    "C": "数据隐藏",
+    "D": "数据抽象"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K03"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "25A-X02",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 2,
+   "score": 1,
+   "stem": "表达式 `++i*k` 中 `++` 和 `*` 都是友元函数重载的运算符，其函数调用格式为（ ）",
+   "options": {
+    "A": "`operator *(operator++(k),i)`",
+    "B": "`operator*(operator++(i), k)`",
+    "C": "`i.operator++().operator *(k)`",
+    "D": "`k.operator *(operator++(i))`"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K39"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-X03",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 3,
+   "score": 1,
+   "stem": "一个类的友元函数能够访问该类的（ ）",
+   "options": {
+    "A": "私有成员",
+    "B": "所有成员",
+    "C": "公有成员",
+    "D": "受保护成员"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K21"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-X04",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 4,
+   "score": 1,
+   "stem": "若 `int i=160;`，下列引用正确的是（ ）",
+   "options": {
+    "A": "`int &r;`",
+    "B": "`int &r=160;`",
+    "C": "`int &r=i;`",
+    "D": "`int &r=&i;`"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K06"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-X05",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 5,
+   "score": 1,
+   "stem": "下面（ ）不是函数重载。",
+   "options": {
+    "A": "`void play(int)` 和 `void play()`",
+    "B": "`play()` 和 `~play()`",
+    "C": "`void play(int)` 和 `int play(float)`",
+    "D": "`void play(int,float)` 和 `int play(float,int)`"
+   },
+   "answer": "B",
+   "explanation": "析构函数不能重载，且名字不同",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K07"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-X06",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 6,
+   "score": 1,
+   "stem": "公有继承方式下，基类的私有成员将成为派生类中的（ ）成员。",
+   "options": {
+    "A": "不可访问",
+    "B": "public",
+    "C": "protected",
+    "D": "private"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K23"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-X07",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 7,
+   "score": 1,
+   "stem": "下面关于类模板叙述不正确的是（ ）",
+   "options": {
+    "A": "可以有多个构造函数",
+    "B": "类模板是模板类的实例",
+    "C": "类模板描述的是一组类",
+    "D": "类模板可以有多个参数"
+   },
+   "answer": "B",
+   "explanation": "应为“模板类是类模板的实例”",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K42"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-X08",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 8,
+   "score": 1,
+   "stem": "下面（ ）运算符不能被重载。",
+   "options": {
+    "A": "`+`",
+    "B": "`<<`",
+    "C": "`=`",
+    "D": "`::`"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K35"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-X09",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 9,
+   "score": 1,
+   "stem": "下面有关类性质的说法错误的是（ ）",
+   "options": {
+    "A": "一个类可以有多个构造函数，但不能有多个析构函数",
+    "B": "析构函数和构造函数都不能有返回类型",
+    "C": "一个类中不可以声明具有类类型的数据成员",
+    "D": "不能给析构函数指定参数"
+   },
+   "answer": "C",
+   "explanation": "类可以包含类类型的对象成员",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K09",
+    "K20"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-X10",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 10,
+   "score": 1,
+   "stem": "`Per a[3], b, c(3), *p[3];` 调用构造函数的次数为（ ）",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "6"
+   },
+   "answer": "C",
+   "explanation": "3 + 1 + 1 + 0 = 5",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K16"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-X11",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 11,
+   "score": 1,
+   "stem": "cout 是 I/O 流库中预定义的（ ）",
+   "options": {
+    "A": "类",
+    "B": "对象",
+    "C": "文件",
+    "D": "函数"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K44"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "25A-X12",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 12,
+   "score": 1,
+   "stem": "下列关于异常的叙述错误的是（ ）",
+   "options": {
+    "A": "编译错误属于异常，可以抛出",
+    "B": "异常处理机制是管理程序运行期间错误的一种结构化方法",
+    "C": "异常值可以是类对象",
+    "D": "只要是编程者认为是异常的都可当异常抛出"
+   },
+   "answer": "A",
+   "explanation": "异常用于运行时错误，编译错误不能抛出",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K49"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-X13",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 13,
+   "score": 1,
+   "stem": "关于语句 `CRect r(10,20,40,60);`，说法正确的是（ ）",
+   "options": {
+    "A": "矩形左上角顶点 (10,20)，右下角顶点 (40,60)",
+    "B": "矩形左上角顶点 (40,60)，右下角顶点 (10,20)",
+    "C": "矩形左下角顶点 (10,20)，右上角顶点 (40,60)",
+    "D": "矩形左下角顶点 (40,60)，右上角顶点 (10,20)"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K60"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-X14",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 14,
+   "score": 1,
+   "stem": "（ ）可实现弹出“警告 / 确定关闭对话框吗？”（询问图标＋确定/取消按钮）的消息框。",
+   "options": {
+    "A": "`MessageBox(\"警告\", \"确定关闭对话框吗？\", MB_ICONQUESTION | MB_OKCANCEL);`",
+    "B": "`MessageBox(\"警告\", \"确定关闭对话框吗？\", MB_ICONQUESTION, MB_OKCANCEL);`",
+    "C": "`MessageBox(\"确定关闭对话框吗？\", \"警告\", MB_ICONQUESTION , MB_OKCANCEL);`",
+    "D": "`MessageBox(\"确定关闭对话框吗？\", \"警告\", MB_ICONQUESTION | MB_OKCANCEL);`"
+   },
+   "answer": "D",
+   "explanation": "参数顺序：正文、标题；多个标志用 `|` 组合",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K61"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-X15",
+   "year": "25",
+   "paper": "A",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 15,
+   "score": 1,
+   "stem": "关于函数 `UpdateData(FALSE)`，说法正确的是（ ）",
+   "options": {
+    "A": "数据从相关联的成员变量向控件传输",
+    "B": "将控件中输入的值更新到相关联的成员变量",
+    "C": "实现不同控件之间的数据交换",
+    "D": "实现与不同控件相关联变量的数据交换"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K62"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "25B-X01",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 1,
+   "score": 1,
+   "stem": "（ ）是对象的抽象及描述，是具有共同属性和操作的多个对象相似特性的统一描述体。",
+   "options": {
+    "A": "模板",
+    "B": "类",
+    "C": "函数",
+    "D": "属性"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K03"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "25B-X02",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 2,
+   "score": 1,
+   "stem": "表达式 `++k*n` 中 `++` 和 `*` 都是友元函数重载的运算符，其函数调用格式为（ ）",
+   "options": {
+    "A": "`k.operator++(operator *(n))`",
+    "B": "`n.operator *(operator++(k))`",
+    "C": "`operator *(operator++(n),k)`",
+    "D": "`operator*(operator++(k), n)`"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K39"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-X03",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 3,
+   "score": 1,
+   "stem": "保护继承方式下，基类的公有成员将成为派生类中的（ ）成员。",
+   "options": {
+    "A": "不可访问",
+    "B": "public",
+    "C": "protected",
+    "D": "private"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K23"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-X04",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 4,
+   "score": 1,
+   "stem": "cin 是 I/O 流库中预定义的（ ）",
+   "options": {
+    "A": "类",
+    "B": "对象",
+    "C": "文件",
+    "D": "函数"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K44"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "25B-X05",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 5,
+   "score": 1,
+   "stem": "下面（ ）不是函数重载。",
+   "options": {
+    "A": "`FA()` 和 `~FA()`",
+    "B": "`void FA(int)` 和 `void FA()`",
+    "C": "`void FA(int)` 和 `int FA(float)`",
+    "D": "`void FA(int,float)` 和 `int FA(float,int)`"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K07"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-X06",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 6,
+   "score": 1,
+   "stem": "一个类的友元类能够访问该类的（ ）",
+   "options": {
+    "A": "所有成员",
+    "B": "公有成员",
+    "C": "受保护成员",
+    "D": "私有成员"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K21"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-X07",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 7,
+   "score": 1,
+   "stem": "若 `int a=17;`，下列引用正确的是（ ）",
+   "options": {
+    "A": "`int &r=&a;`",
+    "B": "`int &r=17;`",
+    "C": "`int &r;`",
+    "D": "`int &r=a;`"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K06"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-X08",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 8,
+   "score": 1,
+   "stem": "下面关于类模板叙述不正确的是（ ）",
+   "options": {
+    "A": "类模板可以有多个构造函数",
+    "B": "类模板可以有多个参数",
+    "C": "一个类模板可以用来实例化多个模板类",
+    "D": "类模板是模板类的实例"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K42"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-X09",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 9,
+   "score": 1,
+   "stem": "下面（ ）运算符不能被重载。",
+   "options": {
+    "A": "`=`",
+    "B": "`+`",
+    "C": "`::`",
+    "D": "`>>`"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K35"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-X10",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 10,
+   "score": 1,
+   "stem": "`Per *p[2], a[2], b, c(2);` 调用构造函数的次数为（ ）",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "6"
+   },
+   "answer": "B",
+   "explanation": "0 + 2 + 1 + 1 = 4",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K16"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-X11",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 11,
+   "score": 1,
+   "stem": "下面有关类性质的说法错误的是（ ）",
+   "options": {
+    "A": "一个类中不可以声明具有类类型的数据成员",
+    "B": "析构函数和构造函数都不能有返回类型",
+    "C": "不能给析构函数指定参数",
+    "D": "一个类不可以有多个析构函数"
+   },
+   "answer": "A",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K09",
+    "K20"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-X12",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 12,
+   "score": 1,
+   "stem": "下列关于异常的叙述错误的是（ ）",
+   "options": {
+    "A": "异常处理机制是管理程序运行期间错误的一种结构化方法",
+    "B": "编译错误属于异常，可以抛出",
+    "C": "异常值可以是常量",
+    "D": "只要是编程者认为是异常的都可当异常抛出"
+   },
+   "answer": "B",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K49"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-X13",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 13,
+   "score": 1,
+   "stem": "关于语句 `CRect rect(10,20,30,40);`，说法正确的是（ ）",
+   "options": {
+    "A": "矩形左下角 (10,20)，右上角 (30,40)",
+    "B": "矩形右上角 (10,20)，左下角 (30,40)",
+    "C": "矩形右下角 (10,20)，左上角 (30,40)",
+    "D": "矩形左上角 (10,20)，右下角 (30,40)"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K60"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-X14",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 14,
+   "score": 1,
+   "stem": "（ ）可实现弹出“提示 / n为正整数”（信息图标＋确定按钮）的消息框。",
+   "options": {
+    "A": "`MessageBox(\"提示\", \"n为正整数\", MB_ICONINFORMATION, MB_OK);`",
+    "B": "`MessageBox(\"提示\", \"n为正整数\", MB_ICONINFORMATION | MB_OK);`",
+    "C": "`MessageBox(\"n为正整数\", \"提示\", MB_ICONINFORMATION | MB_OK);`",
+    "D": "`MessageBox(\"n为正整数\", \"提示\", MB_ICONINFORMATION, MB_OK);`"
+   },
+   "answer": "C",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K61"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-X15",
+   "year": "25",
+   "paper": "B",
+   "type": "X",
+   "typeName": "选择题",
+   "num": 15,
+   "score": 1,
+   "stem": "关于函数 `UpdateData(TRUE)`，说法正确的是（ ） --- ## 二、程序填空题（分析程序，并将程序补充完整，共 15 题） > 2023 年试卷未设置独立填空大题；2024、2025 年试卷以“分析程序并将程序补充完整”形式考查，归入本类。 ### 2.1 2024 年试卷",
+   "options": {
+    "A": "实现不同控件之间的数据交换",
+    "B": "实现与不同控件相关联变量的数据交换",
+    "C": "数据从相关联的成员变量向控件传输",
+    "D": "将控件中输入的值更新到相关联的成员变量"
+   },
+   "answer": "D",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K62"
+   ],
+   "stars": 1
+  },
+  {
+   "id": "24A-F01",
+   "year": "24",
+   "paper": "A",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 1,
+   "score": 6,
+   "stem": "下列程序输出为 `(4,6)`，补全程序。",
+   "options": {},
+   "answer": "(1) `class complex`；(2) `real=a; image=b;`；(3) `ostream & operator<<(ostream & output, complex & a)`",
+   "explanation": "",
+   "code": "#include <iostream>\nusing namespace std;\n        (1)                   // Complex 类定义开始\n{ int real,image;\npublic:\n    complex(){real=0;image=0;}\n    complex(int a,int b) { (2) }\n    complex operator+(complex &a)\n    { int r=a.real+real; int i=a.image+image; return complex(r,i); }\nfriend ostream & operator<<(ostream &output ,complex & a);\n};\n                 (3)\n{ output<<\"(\"<<a.real<<\",\"<<a.image<<\")\"<<endl; return output; }\nvoid main(){ complex X(3,4),Y(1,2),Z; Z=X+Y; cout<<Z<<endl; }",
+   "codes": [
+    "#include <iostream>\nusing namespace std;\n        (1)                   // Complex 类定义开始\n{ int real,image;\npublic:\n    complex(){real=0;image=0;}\n    complex(int a,int b) { (2) }\n    complex operator+(complex &a)\n    { int r=a.real+real; int i=a.image+image; return complex(r,i); }\nfriend ostream & operator<<(ostream &output ,complex & a);\n};\n                 (3)\n{ output<<\"(\"<<a.real<<\",\"<<a.image<<\")\"<<endl; return output; }\nvoid main(){ complex X(3,4),Y(1,2),Z; Z=X+Y; cout<<Z<<endl; }"
+   ],
+   "kps": [
+    "K36",
+    "K38"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24A-F02",
+   "year": "24",
+   "paper": "A",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 2,
+   "score": 6,
+   "stem": "程序输出 `name:李明 / grade:2`，补全程序（基类 person、派生类 student 的构造与显示）。",
+   "options": {},
+   "answer": "(1) `person(s)`；(2) `person::display();`；(3) `s.display();`",
+   "explanation": "",
+   "code": "class student:public person\n{ public: student(char *s,int g): (1) {grade=g;}\n  void display(){ (2) cout<<\"grade:\"<<grade<<endl; }\nprivate: int grade; };\nint main(){ student s(\"李明\",2); (3) return 0; }",
+   "codes": [
+    "class student:public person\n{ public: student(char *s,int g): (1) {grade=g;}\n  void display(){ (2) cout<<\"grade:\"<<grade<<endl; }\nprivate: int grade; };\nint main(){ student s(\"李明\",2); (3) return 0; }"
+   ],
+   "kps": [
+    "K20",
+    "K25",
+    "K24"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24A-F03",
+   "year": "24",
+   "paper": "A",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 3,
+   "score": 8,
+   "stem": "统计文本文件 abc.txt 中的字符个数，补全程序。",
+   "options": {},
+   "answer": "(1) `fstream`；(2) `\"abc.txt\",ios::in`（或 `\"abc.txt\"`）；(3) `i++;`（或 `i=i+1;`）；(4) `file.close();`",
+   "explanation": "",
+   "code": "#include <fstream>          // (1)\nfstream file;\nfile.open( (2) );\nwhile(!file.eof()){ file.get(ch); (3) }\ncout<<\"character:\"<<i<<endl;\n   (4)",
+   "codes": [
+    "#include <fstream>          // (1)\nfstream file;\nfile.open( (2) );\nwhile(!file.eof()){ file.get(ch); (3) }\ncout<<\"character:\"<<i<<endl;\n   (4)"
+   ],
+   "kps": [
+    "K45",
+    "K47"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-F01",
+   "year": "24",
+   "paper": "B",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 1,
+   "score": 6,
+   "stem": "程序输出 `num:1001 / grade:2`，补全基类 per 与派生类 stu。",
+   "options": {},
+   "answer": "(1) `class per`；(2) `grade=g;`；(3) `\"1001\",2`",
+   "explanation": "",
+   "code": "        (1)\n{ public : per(char *s){ strcpy(num,s);} ... private: char num[20]; };\nclass stu: public per\n{ public: stu(char *s,int g):per(s) { (2) }\n  void display(){ per::display(); cout<<\"grade:\"<<grade<<endl;} private: int grade; };\nint main(){ stu s( (3) ); s.display(); return 0; }",
+   "codes": [
+    "        (1)\n{ public : per(char *s){ strcpy(num,s);} ... private: char num[20]; };\nclass stu: public per\n{ public: stu(char *s,int g):per(s) { (2) }\n  void display(){ per::display(); cout<<\"grade:\"<<grade<<endl;} private: int grade; };\nint main(){ stu s( (3) ); s.display(); return 0; }"
+   ],
+   "kps": [
+    "K20",
+    "K24"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24B-F02",
+   "year": "24",
+   "paper": "B",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 2,
+   "score": 6,
+   "stem": "统计文本文件 123.txt 中的字符个数，补全程序。",
+   "options": {},
+   "answer": "(1) `fstream doc;`；(2) `n++;`；(3) `doc.close();`",
+   "explanation": "",
+   "code": "int main(){ (1) ; doc.open(\"123.txt\",ios::in); ...\nwhile(!doc.eof()){doc.get(ch); (2) }\ncout<<\"character:\"<<n<<endl; (3) return 0; }",
+   "codes": [
+    "int main(){ (1) ; doc.open(\"123.txt\",ios::in); ...\nwhile(!doc.eof()){doc.get(ch); (2) }\ncout<<\"character:\"<<n<<endl; (3) return 0; }"
+   ],
+   "kps": [
+    "K45",
+    "K47"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24B-F03",
+   "year": "24",
+   "paper": "B",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 3,
+   "score": 8,
+   "stem": "复数类减法，输出 `(4,3)`，补全程序。",
+   "options": {},
+   "answer": "(1) `int real,image;`；(2) `int i=image-b.image;`；(3) `ostream & out,complex & a`；(4) `C=A-B;`",
+   "explanation": "",
+   "code": "class complex\n{ (1) \npublic: complex(){real=0;image=0;}\n  complex(int m,int n){ real=m;image=n;}\n  complex operator-(complex &b){ int r=real-b.real; (2) return complex(r,i);}\nfriend ostream & operator<<( (3) );\n};\nvoid main(){ complex A(5,6),B(1,3),C; (4) cout<<C<<endl; }",
+   "codes": [
+    "class complex\n{ (1) \npublic: complex(){real=0;image=0;}\n  complex(int m,int n){ real=m;image=n;}\n  complex operator-(complex &b){ int r=real-b.real; (2) return complex(r,i);}\nfriend ostream & operator<<( (3) );\n};\nvoid main(){ complex A(5,6),B(1,3),C; (4) cout<<C<<endl; }"
+   ],
+   "kps": [
+    "K36",
+    "K38"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24C-F01",
+   "year": "24",
+   "paper": "C",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 1,
+   "score": 6,
+   "stem": "统计文本文件 cha.txt 中的字符个数，补全程序。",
+   "options": {},
+   "answer": "(1) `f1.open`；(2) `i++;`；(3) `f1.close();`",
+   "explanation": "",
+   "code": "fstream f1;\n      （1） (\"cha.txt\",ios::in);\nwhile(!f1.eof()){ f1.get(ch); （2） }\ncout<<\"character:\"<<i<<endl;\n      （3）",
+   "codes": [
+    "fstream f1;\n      （1） (\"cha.txt\",ios::in);\nwhile(!f1.eof()){ f1.get(ch); （2） }\ncout<<\"character:\"<<i<<endl;\n      （3）"
+   ],
+   "kps": [
+    "K45",
+    "K47"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "24C-F02",
+   "year": "24",
+   "paper": "C",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 2,
+   "score": 6,
+   "stem": "复数类加法，输出 `(3,7)`，补全程序。",
+   "options": {},
+   "answer": "(1) `int real,image;`；(2) `complex(int x,int y)`；(3) `int r=a.real+real;`",
+   "explanation": "",
+   "code": "class complex\n{ (1)\npublic: complex(){real=0;image=0;}\n       (2) {real=x;image=y;}\n  complex operator+(complex &a){ (3) int i=a.image+image; return complex(r,i);}\nfriend ostream & operator<<(ostream &output ,complex & m);\n};\nvoid main(){ complex X(1,4),Y(2,3),Z; Z=X+Y; cout<<Z<<endl; }",
+   "codes": [
+    "class complex\n{ (1)\npublic: complex(){real=0;image=0;}\n       (2) {real=x;image=y;}\n  complex operator+(complex &a){ (3) int i=a.image+image; return complex(r,i);}\nfriend ostream & operator<<(ostream &output ,complex & m);\n};\nvoid main(){ complex X(1,4),Y(2,3),Z; Z=X+Y; cout<<Z<<endl; }"
+   ],
+   "kps": [
+    "K36",
+    "K38"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24C-F03",
+   "year": "24",
+   "paper": "C",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 3,
+   "score": 6,
+   "stem": "程序输出 `name:王芳 / grade:3`，补全派生类定义。 ### 2.2 2025 年试卷",
+   "options": {},
+   "answer": "(1) `display()`；(2) `public person`；(3) `person(s)`；(4) `int grade;`",
+   "explanation": "",
+   "code": "class person\n{ public : person(char *s){ strcpy(name,s);}\n  void (1) { cout<<\"name:\"<<name<<endl;} private: char name[20]; };\nclass student: (2)\n{ public: student(char *s,int g): (3) { grade=g; }\n  void display(){ person::display(); cout<<\"grade:\"<<grade<<endl;}\nprivate: (4) };",
+   "codes": [
+    "class person\n{ public : person(char *s){ strcpy(name,s);}\n  void (1) { cout<<\"name:\"<<name<<endl;} private: char name[20]; };\nclass student: (2)\n{ public: student(char *s,int g): (3) { grade=g; }\n  void display(){ person::display(); cout<<\"grade:\"<<grade<<endl;}\nprivate: (4) };"
+   ],
+   "kps": [
+    "K20",
+    "K24"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-F01",
+   "year": "25",
+   "paper": "A",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 1,
+   "score": 4,
+   "stem": "程序输出 `n=4`，补全静态计数器类。",
+   "options": {},
+   "answer": "(1) `static int n;`；(2) `int Test::n=0;`",
+   "explanation": "",
+   "code": "class Test{\n      (1)\npublic: Test(){n++;} ~Test(){n--;}\n  static int GetNum(){ return n;}\n};\n      (2)\nint main(){ Test a,b,c,d; cout<<\"n=\"<<Test::GetNum()<<endl; return 1; }",
+   "codes": [
+    "class Test{\n      (1)\npublic: Test(){n++;} ~Test(){n--;}\n  static int GetNum(){ return n;}\n};\n      (2)\nint main(){ Test a,b,c,d; cout<<\"n=\"<<Test::GetNum()<<endl; return 1; }"
+   ],
+   "kps": [
+    "K17"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-F02",
+   "year": "25",
+   "paper": "A",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 2,
+   "score": 6,
+   "stem": "将 a.txt 内容输出到屏幕，补全程序。",
+   "options": {},
+   "answer": "(1) `#include <fstream>`；(2) `cout<<ch;`；(3) `fin.close();`",
+   "explanation": "",
+   "code": "#include<iostream>\n      (1)\nint main(){ ifstream fin(\"a.txt\"); if(fin.fail()){ cerr << \"open file fail\\n\"; return EXIT_FAILURE; }\n  char ch; ch = fin.get();\n  while(!fin.eof()){ (2) ch = fin.get(); }\n      (3)\n  return 1; }",
+   "codes": [
+    "#include<iostream>\n      (1)\nint main(){ ifstream fin(\"a.txt\"); if(fin.fail()){ cerr << \"open file fail\\n\"; return EXIT_FAILURE; }\n  char ch; ch = fin.get();\n  while(!fin.eof()){ (2) ch = fin.get(); }\n      (3)\n  return 1; }"
+   ],
+   "kps": [
+    "K45",
+    "K47"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25A-F03",
+   "year": "25",
+   "paper": "A",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 3,
+   "score": 6,
+   "stem": "程序输出 `14:10:20`，补全 Time 类。",
+   "options": {},
+   "answer": "(1) `public`；(2) `void setTime(int h,int m,int s)`；(3) `t.display()`",
+   "explanation": "",
+   "code": "class Time{ int hour,minute,second;\n      (1) :\n      (2)\n  { hour=h; minute=m; second=s; }\n  void display(){ cout<<hour<<\": \"<<minute<<\": \"<<second<<endl; }\n};\nint main(){ Time t; t.setTime(14,10,20); (3) return 1; }",
+   "codes": [
+    "class Time{ int hour,minute,second;\n      (1) :\n      (2)\n  { hour=h; minute=m; second=s; }\n  void display(){ cout<<hour<<\": \"<<minute<<\": \"<<second<<endl; }\n};\nint main(){ Time t; t.setTime(14,10,20); (3) return 1; }"
+   ],
+   "kps": [
+    "K13",
+    "K19"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-F01",
+   "year": "25",
+   "paper": "B",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 1,
+   "score": 6,
+   "stem": "程序输出 `9:11:23`，补全 Time 类构造函数。",
+   "options": {},
+   "answer": "(1) `public`；(2) `Time(int x,int y,int z)`；(3) `s.display()`",
+   "explanation": "",
+   "code": "class Time{ int hour,minute,second;\n      (1) :\n      (2)\n  { hour=x; minute=y; second=z; }\n  void display(){ cout<<hour<<\": \"<<minute<<\": \"<<second<<endl; } };\nint main(){ Time s(9,11,23); (3) ; return 1; }",
+   "codes": [
+    "class Time{ int hour,minute,second;\n      (1) :\n      (2)\n  { hour=x; minute=y; second=z; }\n  void display(){ cout<<hour<<\": \"<<minute<<\": \"<<second<<endl; } };\nint main(){ Time s(9,11,23); (3) ; return 1; }"
+   ],
+   "kps": [
+    "K13",
+    "K19"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-F02",
+   "year": "25",
+   "paper": "B",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 2,
+   "score": 4,
+   "stem": "程序输出 `number=3`，补全 Person 类中静态计数成员。",
+   "options": {},
+   "answer": "(1) `string name;`；(2) `int Person::number=0;`",
+   "explanation": "",
+   "code": "class Person{\n      (1)\npublic: Person( string n=\"\"){ name=n; number++;}\n  ~Person(){number--;} static int number;\n};\n      (2)\nint main(){ Person s[3]; cout<<\"number=\"<<Person::number<<endl; return 1; }",
+   "codes": [
+    "class Person{\n      (1)\npublic: Person( string n=\"\"){ name=n; number++;}\n  ~Person(){number--;} static int number;\n};\n      (2)\nint main(){ Person s[3]; cout<<\"number=\"<<Person::number<<endl; return 1; }"
+   ],
+   "kps": [
+    "K17"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "25B-F03",
+   "year": "25",
+   "paper": "B",
+   "type": "F",
+   "typeName": "填空题",
+   "num": 3,
+   "score": 6,
+   "stem": "将 a.txt 内容复制到 b.txt，补全程序。 --- ## 三、论述题 / 原理分析与应用题（共 9 题，均在 2023 年试卷）",
+   "options": {},
+   "answer": "(1) `#include<fstream>`；(2) `ofile.open(\"b.txt\");` 或 `ofile.open(\"b.txt\",ios::out);`；(3) `ofile.put(ch);` 或 `ofile.write(&ch,sizeof(char));`",
+   "explanation": "",
+   "code": "#include<iostream>\n      (1)\nint main(){ ifstream ifile(\"a.txt\"); ofstream ofile;\n      (2)\n  if(ifile.fail() || ofile.fail()){ cerr<<\"open file fail\\n\"; return EXIT_FAILURE; }\n  char ch; ch = ifile.get();\n  while(!ifile.eof()){ (3) ch = ifile.get(); }\n  ifile.close(); ofile.close(); return 1; }",
+   "codes": [
+    "#include<iostream>\n      (1)\nint main(){ ifstream ifile(\"a.txt\"); ofstream ofile;\n      (2)\n  if(ifile.fail() || ofile.fail()){ cerr<<\"open file fail\\n\"; return EXIT_FAILURE; }\n  char ch; ch = ifile.get();\n  while(!ifile.eof()){ (3) ch = ifile.get(); }\n  ifile.close(); ofile.close(); return 1; }"
+   ],
+   "kps": [
+    "K45",
+    "K47"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "23A-L01",
+   "year": "23",
+   "paper": "A",
+   "type": "L",
+   "typeName": "论述题",
+   "num": 1,
+   "score": 6,
+   "stem": "当定义一个类时，该类既有基类，也有对象成员。创建该类对象时构造函数的调用顺序是什么？程序结束时析构函数的调用顺序又是什么？",
+   "options": {},
+   "answer": "构造函数调用顺序：基类构造函数 → 对象成员构造函数 → 派生类自身构造函数（题设情形答“Bs 类构造 → Cm 类构造 → Dr 类构造”）。析构函数调用顺序与构造相反：派生类自身析构 → 对象成员析构 → 基类析构（即“~Dr → ~Cm → ~Bs”）。",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K20",
+    "K27"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23A-L02",
+   "year": "23",
+   "paper": "A",
+   "type": "L",
+   "typeName": "论述题",
+   "num": 2,
+   "score": 6,
+   "stem": "在哪些情况下，可以将派生类对象作为基类对象使用？简要描述每种情况并举例。",
+   "options": {},
+   "answer": "三种情况：①派生类对象可赋值给基类对象，如 `Stu s; Person p; p=s;`；②派生类对象可初始化基类引用，如 `Stu s; Person &pr=s;`；③基类指针可指向派生类对象，如 `Stu s; Person *p; p=&s;`。",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K25"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23A-L03",
+   "year": "23",
+   "paper": "A",
+   "type": "L",
+   "typeName": "论述题",
+   "num": 3,
+   "score": 8,
+   "stem": "假设创建 MFC 单文档视图项目，项目名 Demo，应用程序向导会生成哪 4 个类？这 4 个类的基类分别是什么？",
+   "options": {},
+   "answer": "生成 `CDemoApp`、`CMainFrame`、`CDemoDoc`、`CDemoView` 四个类；基类分别为 `CWinApp`、`CFrameWnd`、`CDocument`、`CView`（或其派生类）。",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K64"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23B-L01",
+   "year": "23",
+   "paper": "B",
+   "type": "L",
+   "typeName": "论述题",
+   "num": 1,
+   "score": 6,
+   "stem": "当类既有基类又有对象成员时，构造与析构函数的调用顺序是什么？",
+   "options": {},
+   "answer": "同 23A-L01：构造顺序为基类→对象成员→派生类；析构顺序为派生类→对象成员→基类。",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K20",
+    "K27"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23B-L02",
+   "year": "23",
+   "paper": "B",
+   "type": "L",
+   "typeName": "论述题",
+   "num": 2,
+   "score": 6,
+   "stem": "C++ 中通过基类定义派生类时，默认是哪种继承？该继承下基类成员的访问权限在派生类中如何变化？用默认继承方式创建派生类对象后，能否通过对象名访问基类的公有成员？为什么？",
+   "options": {},
+   "answer": "默认是私有继承。私有继承时，基类公有成员 a 在派生类中变为私有，保护成员 b 也变为私有，私有成员 c 不可访问。不能通过派生类对象访问基类公有成员，因为它在派生类中已变为私有成员。",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K24",
+    "K23"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23B-L03",
+   "year": "23",
+   "paper": "B",
+   "type": "L",
+   "typeName": "论述题",
+   "num": 3,
+   "score": 8,
+   "stem": "假设创建 MFC 对话框项目 Demo，向导生成哪 2 个类？基类分别是什么？对话框控件可通过类向导添加哪两类变量实现控件与代码逻辑关联？",
+   "options": {},
+   "answer": "生成 `CDemoApp`（或 App 类）和 `CDemoDlg`（或 Dlg 类）；基类分别为 `CWinApp` 和 `CDialog`（或 `CDialogEx`）。类向导可添加 Control 类和 Value 类两类变量。",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K64",
+    "K65"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23C-L01",
+   "year": "23",
+   "paper": "C",
+   "type": "L",
+   "typeName": "论述题",
+   "num": 1,
+   "score": 6,
+   "stem": "什么是对象成员？当类中包含对象成员时，构造函数和析构函数的调用顺序是什么样的？",
+   "options": {},
+   "answer": "对象成员即作为另一个类的数据成员存在的对象（如 cm）。创建包含对象成员的类对象时，先调用对象成员的构造函数，再调用本类的构造函数；析构时先调用本类析构函数，再调用对象成员的析构函数。",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K20"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23C-L02",
+   "year": "23",
+   "paper": "C",
+   "type": "L",
+   "typeName": "论述题",
+   "num": 2,
+   "score": 6,
+   "stem": "公有继承与保护继承时，基类成员的访问权限在派生类中如何变化？",
+   "options": {},
+   "answer": "公有继承：基类 public 成员在派生类仍为 public，protected 仍为 protected，private 不可访问。保护继承：基类 public 成员在派生类变为 protected，protected 仍为 protected，private 不可访问。",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K23"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23C-L03",
+   "year": "23",
+   "paper": "C",
+   "type": "L",
+   "typeName": "论述题",
+   "num": 3,
+   "score": 8,
+   "stem": "假设创建 MFC 单文档视图项目 Test，向导生成哪 4 个类？对话框控件可通过类向导添加哪两类变量？ --- ## 四、程序阅读题（写出运行结果，共 37 题） ### 4.1 2023 年试卷（4 题/卷，共 12 题）",
+   "options": {},
+   "answer": "生成 `CTestApp`、`CMainFrame`、`CTestDoc`、`CTestView` 四个类。类向导可添加 Control 类和 Value 类两类变量。",
+   "explanation": "",
+   "code": "",
+   "codes": [],
+   "kps": [
+    "K64",
+    "K65"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23A-Y01",
+   "year": "23",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 1,
+   "score": 4,
+   "stem": "阅读程序写出运行结果。",
+   "options": {},
+   "answer": "`Cls` / `Cls Copy` / `~Cls` / `~Cls`",
+   "explanation": "",
+   "code": "#include <iostream>\nusing namespace std;\nclass Cls {\npublic:\n    Cls() { cout << \"Cls\" << endl; }\n    Cls(Cls& c){ cout << \"Cls Copy\" << endl; }\n    ~Cls(){ cout << \"~Cls\" << endl; }\n};\nvoid main(){ Cls a; Cls b = a; }",
+   "codes": [
+    "#include <iostream>\nusing namespace std;\nclass Cls {\npublic:\n    Cls() { cout << \"Cls\" << endl; }\n    Cls(Cls& c){ cout << \"Cls Copy\" << endl; }\n    ~Cls(){ cout << \"~Cls\" << endl; }\n};\nvoid main(){ Cls a; Cls b = a; }"
+   ],
+   "kps": [
+    "K13",
+    "K15"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23A-Y02",
+   "year": "23",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 2,
+   "score": 6,
+   "stem": "阅读程序写出运行结果。",
+   "options": {},
+   "answer": "`x=10,num=102` / `x=20,num=102`",
+   "explanation": "",
+   "code": "class Cls { int x; static int num;\npublic: Cls(int); void Print(); };\nCls::Cls(int _x){ x=_x; num++; }\nvoid Cls::Print(){ cout << \"x=\" << x << \",num=\" << num << endl; }\nint Cls::num = 100;\nvoid main(){ Cls a(10), b(20); a.Print(); b.Print(); }",
+   "codes": [
+    "class Cls { int x; static int num;\npublic: Cls(int); void Print(); };\nCls::Cls(int _x){ x=_x; num++; }\nvoid Cls::Print(){ cout << \"x=\" << x << \",num=\" << num << endl; }\nint Cls::num = 100;\nvoid main(){ Cls a(10), b(20); a.Print(); b.Print(); }"
+   ],
+   "kps": [
+    "K17"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23A-Y03",
+   "year": "23",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 3,
+   "score": 5,
+   "stem": "分析程序写出运行结果。 （析构顺序：派生类→直接基类按声明逆序→虚基类；原卷 W 析构函数内输出字符串误写为 `~Z`，参考答案按 `~W` 记）",
+   "options": {},
+   "answer": "`~V` / `~W` / `~X` / `~Z` / `~Y`",
+   "explanation": "",
+   "code": "class X { public: ~X(){ cout<<\"~X\"<<endl; } };\nclass Y { public: ~Y(){ cout<<\"~Y\"<<endl; } };\nclass Z { public: ~Z(){ cout<<\"~Z\"<<endl; } };\nclass W : public Z, public X, virtual public Y {\npublic: ~W(){ cout<<\"~Z\"<<endl; } };\nclass V : public W { public: ~V(){ cout<<\"~V\"<<endl; } };\nvoid main(){ V v; }",
+   "codes": [
+    "class X { public: ~X(){ cout<<\"~X\"<<endl; } };\nclass Y { public: ~Y(){ cout<<\"~Y\"<<endl; } };\nclass Z { public: ~Z(){ cout<<\"~Z\"<<endl; } };\nclass W : public Z, public X, virtual public Y {\npublic: ~W(){ cout<<\"~Z\"<<endl; } };\nclass V : public W { public: ~V(){ cout<<\"~V\"<<endl; } };\nvoid main(){ V v; }"
+   ],
+   "kps": [
+    "K28",
+    "K27"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "23A-Y04",
+   "year": "23",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 4,
+   "score": 5,
+   "stem": "分析程序写出运行结果。 （原答案卷第二行标注为 23 并附注 22；按前置/后置++语义应为 22，与 23B-Y03 的 `--` 版本一致）",
+   "options": {},
+   "answer": "`the value is 20` / `the value is 22` / `the value is 25`",
+   "explanation": "",
+   "code": "class Increase {\npublic:\n    Increase(int x):value(x){}\n    Increase & operator++();\n    Increase operator++(int);\n    void display(){ cout<<\"the value is \"<<value<<endl; }\nprivate: int value; };\nIncrease& Increase::operator++(){ value++; return *this; }\nIncrease Increase::operator++(int){ Increase temp(*this); value++; return temp; }\nvoid main(){ Increase n(20); (n++).display(); ((++n)++).display(); (++(++n)).display(); }",
+   "codes": [
+    "class Increase {\npublic:\n    Increase(int x):value(x){}\n    Increase & operator++();\n    Increase operator++(int);\n    void display(){ cout<<\"the value is \"<<value<<endl; }\nprivate: int value; };\nIncrease& Increase::operator++(){ value++; return *this; }\nIncrease Increase::operator++(int){ Increase temp(*this); value++; return temp; }\nvoid main(){ Increase n(20); (n++).display(); ((++n)++).display(); (++(++n)).display(); }"
+   ],
+   "kps": [
+    "K37"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "23B-Y01",
+   "year": "23",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 1,
+   "score": 4,
+   "stem": "阅读程序写出运行结果（`Demo d[2];`）。",
+   "options": {},
+   "answer": "`Demo` / `Demo` / `~Demo` / `~Demo`",
+   "explanation": "",
+   "code": "class Demo{ public:\n    Demo(){ cout<<\"Demo\"<<endl; }\n    ~Demo(){ cout<<\"~Demo\"<<endl; } };\nvoid main(){ Demo d[2]; }",
+   "codes": [
+    "class Demo{ public:\n    Demo(){ cout<<\"Demo\"<<endl; }\n    ~Demo(){ cout<<\"~Demo\"<<endl; } };\nvoid main(){ Demo d[2]; }"
+   ],
+   "kps": [
+    "K16",
+    "K13",
+    "K14"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23B-Y02",
+   "year": "23",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 2,
+   "score": 6,
+   "stem": "阅读程序写出运行结果（静态 num 初值 100）。",
+   "options": {},
+   "answer": "`x=10,num=102` / `x=20,num=102`",
+   "explanation": "",
+   "code": "Cls::Cls(int _x){ x=_x; num++; }\nint Cls::num = 100;\nvoid main(){ Cls a(10), b(20); a.Print(); b.Print(); }",
+   "codes": [
+    "Cls::Cls(int _x){ x=_x; num++; }\nint Cls::num = 100;\nvoid main(){ Cls a(10), b(20); a.Print(); b.Print(); }"
+   ],
+   "kps": [
+    "K17"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23B-Y03",
+   "year": "23",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 3,
+   "score": 5,
+   "stem": "分析 `--` 运算符重载程序运行结果。",
+   "options": {},
+   "answer": "`the value is 20` / `the value is 18` / `the value is 15`",
+   "explanation": "",
+   "code": "Increase& Increase::operator--(){ value--; return *this; }\nIncrease Increase::operator--(int){ Increase temp(*this); value--; return temp; }\nvoid main(){ Increase n(20); (n--).display(); ((--n)--).display(); (--(--n)).display(); }",
+   "codes": [
+    "Increase& Increase::operator--(){ value--; return *this; }\nIncrease Increase::operator--(int){ Increase temp(*this); value--; return temp; }\nvoid main(){ Increase n(20); (n--).display(); ((--n)--).display(); (--(--n)).display(); }"
+   ],
+   "kps": [
+    "K37"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "23B-Y04",
+   "year": "23",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 4,
+   "score": 5,
+   "stem": "分析虚继承下析构顺序（E→D）。",
+   "options": {},
+   "answer": "`~E` / `~D` / `~A` / `~B` / `~C`",
+   "explanation": "",
+   "code": "class D : public B, public A, virtual public C { public: ~D(){cout<<\"~D\"<<endl;} };\nclass E : public D { public: ~E(){cout<<\"~E\"<<endl;} };\nvoid main(){ E e; }",
+   "codes": [
+    "class D : public B, public A, virtual public C { public: ~D(){cout<<\"~D\"<<endl;} };\nclass E : public D { public: ~E(){cout<<\"~E\"<<endl;} };\nvoid main(){ E e; }"
+   ],
+   "kps": [
+    "K28",
+    "K27"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "23C-Y01",
+   "year": "23",
+   "paper": "C",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 1,
+   "score": 4,
+   "stem": "阅读程序写出运行结果（`Cls c[2];`）。",
+   "options": {},
+   "answer": "`Cls` / `Cls` / `~Cls` / `~Cls`",
+   "explanation": "",
+   "code": "class Cls{ public:\n    Cls(){ cout<<\"Cls\"<<endl; }\n    ~Cls(){ cout<<\"~Cls\"<<endl; } };\nvoid main(){ Cls c[2]; }",
+   "codes": [
+    "class Cls{ public:\n    Cls(){ cout<<\"Cls\"<<endl; }\n    ~Cls(){ cout<<\"~Cls\"<<endl; } };\nvoid main(){ Cls c[2]; }"
+   ],
+   "kps": [
+    "K16",
+    "K13",
+    "K14"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23C-Y02",
+   "year": "23",
+   "paper": "C",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 2,
+   "score": 6,
+   "stem": "阅读程序写出运行结果（静态 num 初值 0）。",
+   "options": {},
+   "answer": "`x=100,num=1` / `x=200,num=2`",
+   "explanation": "",
+   "code": "int Cls::num = 0;\nvoid main(){ Cls a(100); a.Print(); Cls b(200); b.Print(); }",
+   "codes": [
+    "int Cls::num = 0;\nvoid main(){ Cls a(100); a.Print(); Cls b(200); b.Print(); }"
+   ],
+   "kps": [
+    "K17"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23C-Y03",
+   "year": "23",
+   "paper": "C",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 3,
+   "score": 5,
+   "stem": "分析 `++` 运算符重载程序运行结果。",
+   "options": {},
+   "answer": "`the value is 21` / `the value is 21` / `the value is 22`",
+   "explanation": "",
+   "code": "void main(){ Increase n(20); (++n).display(); (n++).display(); n.display(); }",
+   "codes": [
+    "void main(){ Increase n(20); (++n).display(); (n++).display(); n.display(); }"
+   ],
+   "kps": [
+    "K37"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "23C-Y04",
+   "year": "23",
+   "paper": "C",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 4,
+   "score": 5,
+   "stem": "分析虚继承下构造顺序（E→D）。 （按原卷参考答案；标准 C++ 中虚基类 C 应先于 A、B 构造，即 `C A B D E`） ### 4.2 2024 年试卷（5 题/卷，共 15 题）",
+   "options": {},
+   "answer": "`A` / `B` / `C` / `D` / `E`",
+   "explanation": "",
+   "code": "class D : public A, public B, virtual public C { public: D(){cout<<\"D\"<<endl;} };\nclass E : public D { public: E(){cout<<\"E\"<<endl;} };\nvoid main(){ E e; }",
+   "codes": [
+    "class D : public A, public B, virtual public C { public: D(){cout<<\"D\"<<endl;} };\nclass E : public D { public: E(){cout<<\"E\"<<endl;} };\nvoid main(){ E e; }"
+   ],
+   "kps": [
+    "K28",
+    "K27"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "24A-Y01",
+   "year": "24",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 1,
+   "score": 6,
+   "stem": "分析程序，写出运行结果。",
+   "options": {},
+   "answer": "`B1` / `A2`",
+   "explanation": "fun1 为虚函数动态绑定；fun2 非虚，按基类指针静态绑定",
+   "code": "class A{ public: virtual void fun1(){cout<<\"A1\"<<endl;} void fun2(){cout<<\"A2\"<<endl;} };\nclass B:public A{ public: void fun1(){cout<<\"B1\"<<endl;} void fun2(){cout<<\"B2\"<<endl;} };\nint main(){ A *p=new B; p->fun1(); p->fun2(); return 0; }",
+   "codes": [
+    "class A{ public: virtual void fun1(){cout<<\"A1\"<<endl;} void fun2(){cout<<\"A2\"<<endl;} };\nclass B:public A{ public: void fun1(){cout<<\"B1\"<<endl;} void fun2(){cout<<\"B2\"<<endl;} };\nint main(){ A *p=new B; p->fun1(); p->fun2(); return 0; }"
+   ],
+   "kps": [
+    "K31",
+    "K34"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24A-Y02",
+   "year": "24",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 2,
+   "score": 6,
+   "stem": "分析类模板与运算符重载程序运行结果。",
+   "options": {},
+   "answer": "`3` / `8.2`",
+   "explanation": "int 构造时小数被截断",
+   "code": "template <class T> class Num{ T x;\npublic: Num(){}; Num(T x){this->x=x;}\n  Num<T>& operator+(const Num<T>& x2){ static Num<T> temp; temp.x=x+x2.x; return temp; }\n  void disp(){cout<<x<<endl;} };\nvoid main(){ Num<int> A(1.5),B(2.6); Num<double> C(3.8),D(4.4);\n  A=A+B; C=C+D; A.disp(); C.disp(); }",
+   "codes": [
+    "template <class T> class Num{ T x;\npublic: Num(){}; Num(T x){this->x=x;}\n  Num<T>& operator+(const Num<T>& x2){ static Num<T> temp; temp.x=x+x2.x; return temp; }\n  void disp(){cout<<x<<endl;} };\nvoid main(){ Num<int> A(1.5),B(2.6); Num<double> C(3.8),D(4.4);\n  A=A+B; C=C+D; A.disp(); C.disp(); }"
+   ],
+   "kps": [
+    "K42",
+    "K37"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "24A-Y03",
+   "year": "24",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 3,
+   "score": 8,
+   "stem": "分析程序，写出运行结果。",
+   "options": {},
+   "answer": "`1` / `1` / `4` / `3`",
+   "explanation": "先释放 new[] 的两个默认对象，再逆序释放数组 d",
+   "code": "class DA{ int k;\npublic: DA(int x=1):k(x){} ~DA(){cout<<k<<endl;} };\nint main(){ DA d[]={DA(3),DA(4)}; DA *p=new DA[2]; delete []p; return 0; }",
+   "codes": [
+    "class DA{ int k;\npublic: DA(int x=1):k(x){} ~DA(){cout<<k<<endl;} };\nint main(){ DA d[]={DA(3),DA(4)}; DA *p=new DA[2]; delete []p; return 0; }"
+   ],
+   "kps": [
+    "K10",
+    "K14",
+    "K16"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24A-Y04",
+   "year": "24",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 4,
+   "score": 6,
+   "stem": "分析程序，写出运行结果。",
+   "options": {},
+   "answer": "`5` / `Enter main` / `Exit main`",
+   "explanation": "全局静态对象在 main 之前构造",
+   "code": "class base{ int n; public: base(int x){n=x; cout<<\"\"<<n<<endl;} };\nint main(){ cout<<\"Enter main\"<<endl; cout<<\"Exit main\"<<endl; return 0; }\nstatic base a(5);",
+   "codes": [
+    "class base{ int n; public: base(int x){n=x; cout<<\"\"<<n<<endl;} };\nint main(){ cout<<\"Enter main\"<<endl; cout<<\"Exit main\"<<endl; return 0; }\nstatic base a(5);"
+   ],
+   "kps": [
+    "K21"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24A-Y05",
+   "year": "24",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 5,
+   "score": 4,
+   "stem": "分析异常处理程序，写出运行结果。",
+   "options": {},
+   "answer": "`Exceptiontype:A`",
+   "explanation": "catch(A) 在前，按类型匹配并发生对象切片；throw 后 statement 1 不执行",
+   "code": "class A{}; class B:public A{};\nint main(){ try{ throw B(); cout<<\"statement 1.\"<<endl; }\ncatch(double e){cout<<\"Exceptiontype:double\"<<endl;}\ncatch(char *e){cout<<\"Exceptiontype:char *\"<<endl;}\ncatch(A e){cout<<\"Exceptiontype:A \"<<endl;}\ncatch(B e){cout<<\"Exceptiontype:B \"<<endl;}\nreturn 0; }",
+   "codes": [
+    "class A{}; class B:public A{};\nint main(){ try{ throw B(); cout<<\"statement 1.\"<<endl; }\ncatch(double e){cout<<\"Exceptiontype:double\"<<endl;}\ncatch(char *e){cout<<\"Exceptiontype:char *\"<<endl;}\ncatch(A e){cout<<\"Exceptiontype:A \"<<endl;}\ncatch(B e){cout<<\"Exceptiontype:B \"<<endl;}\nreturn 0; }"
+   ],
+   "kps": [
+    "K51",
+    "K53"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "24B-Y01",
+   "year": "24",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 1,
+   "score": 6,
+   "stem": "分析类模板减法程序运行结果。",
+   "options": {},
+   "answer": "`4` / `1.7`",
+   "explanation": "",
+   "code": "template<class T> class Num{ T x;\npublic: Num(){}; Num(T x){this->x=x;}\n  Num<T>& operator-(const Num<T>& x2){ static Num<T> temp; temp.x=x-x2.x; return temp; }\n  void disp(){cout<<x<<endl;} };\nvoid main(){ Num<int> N(6.7),M(2.2); Num<double> X(5.8),Y(4.1);\n  N=N-M; X=X-Y; N.disp(); X.disp(); }",
+   "codes": [
+    "template<class T> class Num{ T x;\npublic: Num(){}; Num(T x){this->x=x;}\n  Num<T>& operator-(const Num<T>& x2){ static Num<T> temp; temp.x=x-x2.x; return temp; }\n  void disp(){cout<<x<<endl;} };\nvoid main(){ Num<int> N(6.7),M(2.2); Num<double> X(5.8),Y(4.1);\n  N=N-M; X=X-Y; N.disp(); X.disp(); }"
+   ],
+   "kps": [
+    "K42",
+    "K36"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24B-Y02",
+   "year": "24",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 2,
+   "score": 6,
+   "stem": "分析程序，写出运行结果。",
+   "options": {},
+   "answer": "`Y1` / `X2`",
+   "explanation": "",
+   "code": "class X{ public: virtual void fun1(){cout<<\"X1\"<<endl;} void fun2(){cout<<\"X2\"<<endl;} };\nclass Y:public X{ public: void fun1(){cout<<\"Y1\"<<endl;} void fun2(){cout<<\"Y2\"<<endl;} };\nint main(){ X *p=new Y; p->fun1(); p->fun2(); return 0; }",
+   "codes": [
+    "class X{ public: virtual void fun1(){cout<<\"X1\"<<endl;} void fun2(){cout<<\"X2\"<<endl;} };\nclass Y:public X{ public: void fun1(){cout<<\"Y1\"<<endl;} void fun2(){cout<<\"Y2\"<<endl;} };\nint main(){ X *p=new Y; p->fun1(); p->fun2(); return 0; }"
+   ],
+   "kps": [
+    "K31",
+    "K34"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24B-Y03",
+   "year": "24",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 3,
+   "score": 8,
+   "stem": "分析程序，写出运行结果。",
+   "options": {},
+   "answer": "`1` / `1` / `5` / `2`",
+   "explanation": "",
+   "code": "class DB{ int k; public: DB(int x=1):k(x){} ~DB(){cout<<k<<endl;} };\nint main(){ DB d[]={DB(2),DB(5)}; DB *p=new DB[2]; delete []p; return 0; }",
+   "codes": [
+    "class DB{ int k; public: DB(int x=1):k(x){} ~DB(){cout<<k<<endl;} };\nint main(){ DB d[]={DB(2),DB(5)}; DB *p=new DB[2]; delete []p; return 0; }"
+   ],
+   "kps": [
+    "K10",
+    "K14"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24B-Y04",
+   "year": "24",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 4,
+   "score": 6,
+   "stem": "分析程序，写出运行结果。",
+   "options": {},
+   "answer": "`8` / `8` / `8`",
+   "explanation": "静态成员为所有对象共享，可通过对象名或类名调用",
+   "code": "class A{ static int n; public: A(){n--;} static void print(){cout<<n<<endl;} };\nint A::n=10;\nvoid main(){ A a,b; a.print(); b.print(); A::print(); }",
+   "codes": [
+    "class A{ static int n; public: A(){n--;} static void print(){cout<<n<<endl;} };\nint A::n=10;\nvoid main(){ A a,b; a.print(); b.print(); A::print(); }"
+   ],
+   "kps": [
+    "K17",
+    "K18"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24B-Y05",
+   "year": "24",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 5,
+   "score": 4,
+   "stem": "分析异常处理程序，写出运行结果。",
+   "options": {},
+   "answer": "`Exceptiontype:Y`",
+   "explanation": "派生类类型的 catch 写在基类之前",
+   "code": "class X{}; class Y:public X{};\nint main(){ try{ throw Y(); cout<<\"Exception.\"<<endl; }\ncatch(float e){cout<<\"Exceptiontype:float\"<<endl;}\ncatch(char *e){cout<<\"Exceptiontype:char *\"<<endl;}\ncatch(Y e){cout<<\"Exceptiontype:Y \"<<endl;}\ncatch(X e){cout<<\"Exceptiontype:X \"<<endl;}\nreturn 0; }",
+   "codes": [
+    "class X{}; class Y:public X{};\nint main(){ try{ throw Y(); cout<<\"Exception.\"<<endl; }\ncatch(float e){cout<<\"Exceptiontype:float\"<<endl;}\ncatch(char *e){cout<<\"Exceptiontype:char *\"<<endl;}\ncatch(Y e){cout<<\"Exceptiontype:Y \"<<endl;}\ncatch(X e){cout<<\"Exceptiontype:X \"<<endl;}\nreturn 0; }"
+   ],
+   "kps": [
+    "K51",
+    "K53"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "24C-Y01",
+   "year": "24",
+   "paper": "C",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 1,
+   "score": 6,
+   "stem": "分析程序，写出运行结果。",
+   "options": {},
+   "answer": "`W1` / `Q2`",
+   "explanation": "",
+   "code": "class W{ public: void fun1(){cout<<\"W1\"<<endl;} virtual void fun2(){cout<<\"W2\"<<endl;} };\nclass Q:public W{ public: void fun1(){cout<<\"Q1\"<<endl;} void fun2(){cout<<\"Q2\"<<endl;} };\nint main(){ W *p=new Q; p->fun1(); p->fun2(); return 0; }",
+   "codes": [
+    "class W{ public: void fun1(){cout<<\"W1\"<<endl;} virtual void fun2(){cout<<\"W2\"<<endl;} };\nclass Q:public W{ public: void fun1(){cout<<\"Q1\"<<endl;} void fun2(){cout<<\"Q2\"<<endl;} };\nint main(){ W *p=new Q; p->fun1(); p->fun2(); return 0; }"
+   ],
+   "kps": [
+    "K31",
+    "K34"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24C-Y02",
+   "year": "24",
+   "paper": "C",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 2,
+   "score": 6,
+   "stem": "分析函数模板程序，写出运行结果。",
+   "options": {},
+   "answer": "`0` / `1.3`",
+   "explanation": "",
+   "code": "template <class T> T m(T x[],int n){ T mv=x[0];\n  for(int i=1;i<n;i++) if(mv>x[i]) mv=x[i];\n  return mv; }\nint main(){ int a[]={14,25,2,0,9,11}; double b[]={13.5,14.6,7.8,9.1,1.3};\n  cout<<m(a,6)<<\"\\n\"<<m(b,5)<<endl; return 0; }",
+   "codes": [
+    "template <class T> T m(T x[],int n){ T mv=x[0];\n  for(int i=1;i<n;i++) if(mv>x[i]) mv=x[i];\n  return mv; }\nint main(){ int a[]={14,25,2,0,9,11}; double b[]={13.5,14.6,7.8,9.1,1.3};\n  cout<<m(a,6)<<\"\\n\"<<m(b,5)<<endl; return 0; }"
+   ],
+   "kps": [
+    "K41"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24C-Y03",
+   "year": "24",
+   "paper": "C",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 3,
+   "score": 8,
+   "stem": "分析程序，写出运行结果。",
+   "options": {},
+   "answer": "`0` / `0` / `3` / `2`",
+   "explanation": "",
+   "code": "class DC{ int k; public: DC(int x=0):k(x){} ~DC(){cout<<k<<endl;} };\nint main(){ DC d[]={DC(2),DC(3)}; DC *p=new DC[2]; delete []p; return 0; }",
+   "codes": [
+    "class DC{ int k; public: DC(int x=0):k(x){} ~DC(){cout<<k<<endl;} };\nint main(){ DC d[]={DC(2),DC(3)}; DC *p=new DC[2]; delete []p; return 0; }"
+   ],
+   "kps": [
+    "K10",
+    "K14"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24C-Y04",
+   "year": "24",
+   "paper": "C",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 4,
+   "score": 6,
+   "stem": "分析程序，写出运行结果。",
+   "options": {},
+   "answer": "`7` / `7` / `7`",
+   "explanation": "",
+   "code": "class A{ static int num; public: A(){num++;} static void print(){cout<<num<<endl;} };\nint A::num=5;\nvoid main(){ A a,b; a.print(); b.print(); A::print(); }",
+   "codes": [
+    "class A{ static int num; public: A(){num++;} static void print(){cout<<num<<endl;} };\nint A::num=5;\nvoid main(){ A a,b; a.print(); b.print(); A::print(); }"
+   ],
+   "kps": [
+    "K17",
+    "K18"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "24C-Y05",
+   "year": "24",
+   "paper": "C",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 5,
+   "score": 4,
+   "stem": "分析多继承二义性程序，写出运行结果。 ### 4.3 2025 年试卷（5 题/卷，共 15 题）",
+   "options": {},
+   "answer": "`100`",
+   "explanation": "用类名限定符消除二义性，访问 C 子对象中的 n",
+   "code": "class A{ public: int n;};\nclass B:public A{}; class C:public A{};\nclass D:public B,public C{ public: int getn(){return C::n;} };\nint main(){ D d; d.B::n=50; d.C::n=100; cout<<d.getn()<<endl; return 0; }",
+   "codes": [
+    "class A{ public: int n;};\nclass B:public A{}; class C:public A{};\nclass D:public B,public C{ public: int getn(){return C::n;} };\nint main(){ D d; d.B::n=50; d.C::n=100; cout<<d.getn()<<endl; return 0; }"
+   ],
+   "kps": [
+    "K29"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "25A-Y01",
+   "year": "25",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 1,
+   "score": 6,
+   "stem": "阅读程序，写出运行结果。",
+   "options": {},
+   "answer": "`a=24` / `b=26`",
+   "explanation": "值传递不改变实参；指针传递使 b 加 2；引用传递使两者再加 4",
+   "code": "void Fun(int a){ a=a+1; }\nvoid Fun(int *p){ *p=*p+2; }\nvoid Fun(int &x, int &y){ x=x+4; y=y+4; }\nint main(){ int a=20,b=20; Fun(a); Fun(&b); Fun(a,b);\n  cout<<\"a=\"<<a<<endl; cout<<\"b=\"<<b<<endl; return 1; }",
+   "codes": [
+    "void Fun(int a){ a=a+1; }\nvoid Fun(int *p){ *p=*p+2; }\nvoid Fun(int &x, int &y){ x=x+4; y=y+4; }\nint main(){ int a=20,b=20; Fun(a); Fun(&b); Fun(a,b);\n  cout<<\"a=\"<<a<<endl; cout<<\"b=\"<<b<<endl; return 1; }"
+   ],
+   "kps": [
+    "K09"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-Y02",
+   "year": "25",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 2,
+   "score": 6,
+   "stem": "阅读程序，写出运行结果。",
+   "options": {},
+   "answer": "`~CX` / `7`",
+   "explanation": "throw 引发栈展开，局部对象先析构；再匹配 catch(int)",
+   "code": "class CX{ public: ~CX(){ cout<<\"~CX\"<<\"\\n\"; } };\nchar Fun(){ CX s1; throw(7); return 'Y'; }\nint main(){ try{ Fun(); } catch(char a){cout<<a<<\"\\n\";} catch(int i){cout<<i<<\"\\n\";} return 1; }",
+   "codes": [
+    "class CX{ public: ~CX(){ cout<<\"~CX\"<<\"\\n\"; } };\nchar Fun(){ CX s1; throw(7); return 'Y'; }\nint main(){ try{ Fun(); } catch(char a){cout<<a<<\"\\n\";} catch(int i){cout<<i<<\"\\n\";} return 1; }"
+   ],
+   "kps": [
+    "K53",
+    "K51"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-Y03",
+   "year": "25",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 3,
+   "score": 6,
+   "stem": "阅读程序，写出运行结果。",
+   "options": {},
+   "answer": "`person` / `student` / `~person`",
+   "explanation": "基类析构函数非虚，未调用派生类析构函数",
+   "code": "class person{ public: person(){cout<<\"person\\n\";} ~person(){cout<<\"~person\\n\";} };\nclass student:public person{ public: student(){cout<<\"student\\n\";} ~student(){cout<<\"~student\\n\";} };\nint main(){ person *ps=new student; delete ps; return 1; }",
+   "codes": [
+    "class person{ public: person(){cout<<\"person\\n\";} ~person(){cout<<\"~person\\n\";} };\nclass student:public person{ public: student(){cout<<\"student\\n\";} ~student(){cout<<\"~student\\n\";} };\nint main(){ person *ps=new student; delete ps; return 1; }"
+   ],
+   "kps": [
+    "K33"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-Y04",
+   "year": "25",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 4,
+   "score": 4,
+   "stem": "阅读程序，写出运行结果。",
+   "options": {},
+   "answer": "`333.45####`",
+   "explanation": "左对齐，宽度 10，不足处以 `#` 填充",
+   "code": "#include<iomanip>\nint main(){ cout.fill('#'); cout.width(10); cout<<setiosflags(ios::left)<<333.45; return 1; }",
+   "codes": [
+    "#include<iomanip>\nint main(){ cout.fill('#'); cout.width(10); cout<<setiosflags(ios::left)<<333.45; return 1; }"
+   ],
+   "kps": [
+    "K48"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25A-Y05",
+   "year": "25",
+   "paper": "A",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 5,
+   "score": 8,
+   "stem": "阅读程序，写出运行结果。",
+   "options": {},
+   "answer": "`2` / `4` / `6` / `8`",
+   "explanation": "基类对象成员→基类成员→派生类对象成员→派生类成员",
+   "code": "class Data{ int x; public: Data(int x){ this->x=x; cout<<x<<endl; } };\nclass Parent{ private: Data data1; int i;\npublic: Parent(int x,int y):data1(x){ i=y; cout<<i<<endl; } };\nclass Child:public Parent{ private: Data data2; int j;\npublic: Child(int a,int b,int c,int d):Parent(a,b),data2(c){ j=d; cout<<j<<endl; } };\nint main(){ Child child(2,4,6,8); return 1; }",
+   "codes": [
+    "class Data{ int x; public: Data(int x){ this->x=x; cout<<x<<endl; } };\nclass Parent{ private: Data data1; int i;\npublic: Parent(int x,int y):data1(x){ i=y; cout<<i<<endl; } };\nclass Child:public Parent{ private: Data data2; int j;\npublic: Child(int a,int b,int c,int d):Parent(a,b),data2(c){ j=d; cout<<j<<endl; } };\nint main(){ Child child(2,4,6,8); return 1; }"
+   ],
+   "kps": [
+    "K20",
+    "K19"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-Y01",
+   "year": "25",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 1,
+   "score": 4,
+   "stem": "阅读程序，写出运行结果。",
+   "options": {},
+   "answer": "`12.3****`",
+   "explanation": "",
+   "code": "int main(){ cout.fill('*'); cout.width(8); cout<<setiosflags(ios::left)<<12.3; return 1; }",
+   "codes": [
+    "int main(){ cout.fill('*'); cout.width(8); cout<<setiosflags(ios::left)<<12.3; return 1; }"
+   ],
+   "kps": [
+    "K48"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-Y02",
+   "year": "25",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 2,
+   "score": 6,
+   "stem": "阅读程序，写出运行结果。",
+   "options": {},
+   "answer": "`a=25` / `b=15`",
+   "explanation": "",
+   "code": "void Fun(int *p, int *q){ *p=*p+*q; }\nvoid Fun(int &x, int &y){ x=x+5; y=y+5; }\nint main(){ int a=10,b=10; Fun(&a,&b); Fun(a,b);\n  cout<<\"a=\"<<a<<endl; cout<<\"b=\"<<b<<endl; return 1; }",
+   "codes": [
+    "void Fun(int *p, int *q){ *p=*p+*q; }\nvoid Fun(int &x, int &y){ x=x+5; y=y+5; }\nint main(){ int a=10,b=10; Fun(&a,&b); Fun(a,b);\n  cout<<\"a=\"<<a<<endl; cout<<\"b=\"<<b<<endl; return 1; }"
+   ],
+   "kps": [
+    "K09"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-Y03",
+   "year": "25",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 3,
+   "score": 6,
+   "stem": "阅读程序，写出运行结果。",
+   "options": {},
+   "answer": "`person` / `student` / `~student` / `~person`",
+   "explanation": "虚析构函数保证派生部分正确释放",
+   "code": "class person{ public: person(){cout<<\"person\\n\";} virtual ~person(){cout<<\"~person\\n\";} };\nclass student:public person{ public: student(){cout<<\"student\\n\";} ~student(){cout<<\"~student\\n\";} };\nint main(){ person *ps=new student; delete ps; return 1; }",
+   "codes": [
+    "class person{ public: person(){cout<<\"person\\n\";} virtual ~person(){cout<<\"~person\\n\";} };\nclass student:public person{ public: student(){cout<<\"student\\n\";} ~student(){cout<<\"~student\\n\";} };\nint main(){ person *ps=new student; delete ps; return 1; }"
+   ],
+   "kps": [
+    "K33"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-Y04",
+   "year": "25",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 4,
+   "score": 6,
+   "stem": "阅读程序，写出运行结果。",
+   "options": {},
+   "answer": "`~CA` / `B`",
+   "explanation": "",
+   "code": "class CA{ public: ~CA(){ cout<<\"~CA\"<<\"\\n\"; } };\nchar Fun(){ CA s1; throw('B'); return 'D'; }\nint main(){ try{Fun();} catch(char c){cout<<c<<\"\\n\";} return 1; }",
+   "codes": [
+    "class CA{ public: ~CA(){ cout<<\"~CA\"<<\"\\n\"; } };\nchar Fun(){ CA s1; throw('B'); return 'D'; }\nint main(){ try{Fun();} catch(char c){cout<<c<<\"\\n\";} return 1; }"
+   ],
+   "kps": [
+    "K53",
+    "K51"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "25B-Y05",
+   "year": "25",
+   "paper": "B",
+   "type": "Y",
+   "typeName": "程序阅读题",
+   "num": 5,
+   "score": 8,
+   "stem": "阅读程序，写出运行结果。 --- ## 五、程序设计题（共 24 题，每题附参考答案） ### 5.1 2023 年试卷（3 题/卷，共 9 题）",
+   "options": {},
+   "answer": "`7` / `7` / `8` / `8`",
+   "explanation": "",
+   "code": "class Data{ int x; public: Data(int x){ this->x=x; cout<<x<<endl; } };\nclass Parent{ private: Data data1; int i;\npublic: Parent(int x):data1(x){ i=x; cout<<i<<endl; } };\nclass Child:public Parent{ private: Data data2; int j;\npublic: Child(int a,int b):Parent(a),data2(b){ j=b; cout<<j<<endl; } };\nint main(){ Child child(7,8); return 1; }",
+   "codes": [
+    "class Data{ int x; public: Data(int x){ this->x=x; cout<<x<<endl; } };\nclass Parent{ private: Data data1; int i;\npublic: Parent(int x):data1(x){ i=x; cout<<i<<endl; } };\nclass Child:public Parent{ private: Data data2; int j;\npublic: Child(int a,int b):Parent(a),data2(b){ j=b; cout<<j<<endl; } };\nint main(){ Child child(7,8); return 1; }"
+   ],
+   "kps": [
+    "K20",
+    "K19"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "23A-P01",
+   "year": "23",
+   "paper": "A",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 1,
+   "score": 12,
+   "stem": "定义 Boss 类（带默认值构造函数 `Boss(int _hp=9999)`、私有 hp、`Attacked(int a=0)`、`ShowHP()`）与 Player 类（`Attack(Boss& b)`），main 测试攻击后显示剩余 hp。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Boss{\n    int hp;\npublic:\n    Boss(int _hp=9999){ hp=_hp; }\n    void Attacked(int a=0){ hp-=a; }\n    void ShowHP(){ cout<<\"HP:\"<<hp<<endl; }\n};\nclass Player{\npublic: void Attack(Boss& b){ b.Attacked(5); }\n};\nvoid main(){ Player p; Boss b; p.Attack(b); b.ShowHP(); }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Boss{\n    int hp;\npublic:\n    Boss(int _hp=9999){ hp=_hp; }\n    void Attacked(int a=0){ hp-=a; }\n    void ShowHP(){ cout<<\"HP:\"<<hp<<endl; }\n};\nclass Player{\npublic: void Attack(Boss& b){ b.Attacked(5); }\n};\nvoid main(){ Player p; Boss b; p.Attack(b); b.ShowHP(); }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Boss{\n    int hp;\npublic:\n    Boss(int _hp=9999){ hp=_hp; }\n    void Attacked(int a=0){ hp-=a; }\n    void ShowHP(){ cout<<\"HP:\"<<hp<<endl; }\n};\nclass Player{\npublic: void Attack(Boss& b){ b.Attacked(5); }\n};\nvoid main(){ Player p; Boss b; p.Attack(b); b.ShowHP(); }"
+   ],
+   "kps": [
+    "K13",
+    "K14",
+    "K09"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "23A-P02",
+   "year": "23",
+   "paper": "A",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 2,
+   "score": 14,
+   "stem": "定义抽象基类 Vehicle（`void Transport()`），派生 Truck、Train 实现各自 Transport；main 中动态创建派生类对象体现运行时多态，且无法创建 Vehicle 实例。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Vehicle{ public: virtual void Transport()=0; };\nclass Truck:public Vehicle{ public: void Transport(){ cout<<\"Truck Transport.\"<<endl; } };\nclass Train:public Vehicle{ public: void Transport(){ cout<<\"Train Transport.\"<<endl; } };\nvoid main(){\n    Vehicle* p;\n    p=new Truck; p->Transport(); delete p;\n    p=new Train; p->Transport(); delete p;\n}",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Vehicle{ public: virtual void Transport()=0; };\nclass Truck:public Vehicle{ public: void Transport(){ cout<<\"Truck Transport.\"<<endl; } };\nclass Train:public Vehicle{ public: void Transport(){ cout<<\"Train Transport.\"<<endl; } };\nvoid main(){\n    Vehicle* p;\n    p=new Truck; p->Transport(); delete p;\n    p=new Train; p->Transport(); delete p;\n}",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Vehicle{ public: virtual void Transport()=0; };\nclass Truck:public Vehicle{ public: void Transport(){ cout<<\"Truck Transport.\"<<endl; } };\nclass Train:public Vehicle{ public: void Transport(){ cout<<\"Train Transport.\"<<endl; } };\nvoid main(){\n    Vehicle* p;\n    p=new Truck; p->Transport(); delete p;\n    p=new Train; p->Transport(); delete p;\n}"
+   ],
+   "kps": [
+    "K32",
+    "K31",
+    "K10"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "23A-P03",
+   "year": "23",
+   "paper": "A",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 3,
+   "score": 14,
+   "stem": "定义复数类 Complex（float real、imag），带参构造函数；用友元函数重载 `+` 和 `<<`；main 测试。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Complex{\n    float real, imag;\npublic:\n    Complex(float r=0.0,float i=0.0){ real=r; imag=i; }\n    friend Complex operator+(Complex,Complex);\n    friend ostream& operator<<(ostream&,Complex&);\n};\nComplex operator+(Complex c1,Complex c2){ return Complex(c1.real+c2.real,c1.imag+c2.imag); }\nostream& operator<<(ostream& out,Complex& c){ out<<c.real<<\",\"<<c.imag<<endl; return out; }\nvoid main(){ Complex C1(1.1,2.2),C2(3.3,4.4),C3; C3=C1+C2; cout<<C3<<endl; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Complex{\n    float real, imag;\npublic:\n    Complex(float r=0.0,float i=0.0){ real=r; imag=i; }\n    friend Complex operator+(Complex,Complex);\n    friend ostream& operator<<(ostream&,Complex&);\n};\nComplex operator+(Complex c1,Complex c2){ return Complex(c1.real+c2.real,c1.imag+c2.imag); }\nostream& operator<<(ostream& out,Complex& c){ out<<c.real<<\",\"<<c.imag<<endl; return out; }\nvoid main(){ Complex C1(1.1,2.2),C2(3.3,4.4),C3; C3=C1+C2; cout<<C3<<endl; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Complex{\n    float real, imag;\npublic:\n    Complex(float r=0.0,float i=0.0){ real=r; imag=i; }\n    friend Complex operator+(Complex,Complex);\n    friend ostream& operator<<(ostream&,Complex&);\n};\nComplex operator+(Complex c1,Complex c2){ return Complex(c1.real+c2.real,c1.imag+c2.imag); }\nostream& operator<<(ostream& out,Complex& c){ out<<c.real<<\",\"<<c.imag<<endl; return out; }\nvoid main(){ Complex C1(1.1,2.2),C2(3.3,4.4),C3; C3=C1+C2; cout<<C3<<endl; }"
+   ],
+   "kps": [
+    "K36",
+    "K38"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "23B-P01",
+   "year": "23",
+   "paper": "B",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 1,
+   "score": 12,
+   "stem": "定义 Car 类（默认参数构造、私有 speed、Acc、ShowSpeed）与 Driver 类（Drive(Car&)），main 测试。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Car{\n    int speed;\npublic:\n    Car(int s=0){ speed=s; }\n    void Acc(int a=0){ speed+=a; }\n    void ShowSpeed(){ cout<<\"Speed:\"<<speed<<endl; }\n};\nclass Driver{ public: void Drive(Car& c){ c.Acc(5); } };\nvoid main(){ Driver d; Car c; d.Drive(c); c.ShowSpeed(); }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Car{\n    int speed;\npublic:\n    Car(int s=0){ speed=s; }\n    void Acc(int a=0){ speed+=a; }\n    void ShowSpeed(){ cout<<\"Speed:\"<<speed<<endl; }\n};\nclass Driver{ public: void Drive(Car& c){ c.Acc(5); } };\nvoid main(){ Driver d; Car c; d.Drive(c); c.ShowSpeed(); }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Car{\n    int speed;\npublic:\n    Car(int s=0){ speed=s; }\n    void Acc(int a=0){ speed+=a; }\n    void ShowSpeed(){ cout<<\"Speed:\"<<speed<<endl; }\n};\nclass Driver{ public: void Drive(Car& c){ c.Acc(5); } };\nvoid main(){ Driver d; Car c; d.Drive(c); c.ShowSpeed(); }"
+   ],
+   "kps": [
+    "K13",
+    "K09"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "23B-P02",
+   "year": "23",
+   "paper": "B",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 2,
+   "score": 14,
+   "stem": "定义抽象 Animal（`Speak()`），派生 Dog、Cat，动态创建对象体现运行时多态，无法创建 Animal 实例。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Animal{ public: virtual void Speak()=0; };\nclass Dog:public Animal{ public: void Speak(){ cout<<\"Dog Speak.\"<<endl; } };\nclass Cat:public Animal{ public: void Speak(){ cout<<\"Cat Speak.\"<<endl; } };\nvoid main(){ Animal* p;\n    p=new Dog; p->Speak(); delete p;\n    p=new Cat; p->Speak(); delete p; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Animal{ public: virtual void Speak()=0; };\nclass Dog:public Animal{ public: void Speak(){ cout<<\"Dog Speak.\"<<endl; } };\nclass Cat:public Animal{ public: void Speak(){ cout<<\"Cat Speak.\"<<endl; } };\nvoid main(){ Animal* p;\n    p=new Dog; p->Speak(); delete p;\n    p=new Cat; p->Speak(); delete p; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Animal{ public: virtual void Speak()=0; };\nclass Dog:public Animal{ public: void Speak(){ cout<<\"Dog Speak.\"<<endl; } };\nclass Cat:public Animal{ public: void Speak(){ cout<<\"Cat Speak.\"<<endl; } };\nvoid main(){ Animal* p;\n    p=new Dog; p->Speak(); delete p;\n    p=new Cat; p->Speak(); delete p; }"
+   ],
+   "kps": [
+    "K32",
+    "K31"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "23B-P03",
+   "year": "23",
+   "paper": "B",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 3,
+   "score": 14,
+   "stem": "定义二维向量类 Vector（float x、y），带参构造；友元重载 `+` 和 `<<`；main 测试。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Vector{\n    float x,y;\npublic:\n    Vector(float _x=0.0,float _y=0.0){ x=_x; y=_y; }\n    friend Vector operator+(Vector,Vector);\n    friend ostream& operator<<(ostream&,Vector&);\n};\nVector operator+(Vector v1,Vector v2){ return Vector(v1.x+v2.x,v1.y+v2.y); }\nostream& operator<<(ostream& out,Vector& v){ out<<v.x<<\",\"<<v.y<<endl; return out; }\nvoid main(){ Vector v1(1.1,2.2),v2(3.3,4.4),v3; v3=v1+v2; cout<<v3<<endl; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Vector{\n    float x,y;\npublic:\n    Vector(float _x=0.0,float _y=0.0){ x=_x; y=_y; }\n    friend Vector operator+(Vector,Vector);\n    friend ostream& operator<<(ostream&,Vector&);\n};\nVector operator+(Vector v1,Vector v2){ return Vector(v1.x+v2.x,v1.y+v2.y); }\nostream& operator<<(ostream& out,Vector& v){ out<<v.x<<\",\"<<v.y<<endl; return out; }\nvoid main(){ Vector v1(1.1,2.2),v2(3.3,4.4),v3; v3=v1+v2; cout<<v3<<endl; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Vector{\n    float x,y;\npublic:\n    Vector(float _x=0.0,float _y=0.0){ x=_x; y=_y; }\n    friend Vector operator+(Vector,Vector);\n    friend ostream& operator<<(ostream&,Vector&);\n};\nVector operator+(Vector v1,Vector v2){ return Vector(v1.x+v2.x,v1.y+v2.y); }\nostream& operator<<(ostream& out,Vector& v){ out<<v.x<<\",\"<<v.y<<endl; return out; }\nvoid main(){ Vector v1(1.1,2.2),v2(3.3,4.4),v3; v3=v1+v2; cout<<v3<<endl; }"
+   ],
+   "kps": [
+    "K36",
+    "K38"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "23C-P01",
+   "year": "23",
+   "paper": "C",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 1,
+   "score": 12,
+   "stem": "定义 Book 类（默认构造、私有 num、Borrowed、ShowNum）与 Reader 类（Borrow(Book&)），main 测试。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Book{\n    int num;\npublic:\n    Book(int n=10){ num=n; }\n    void Borrowed(){ num--; }\n    void ShowNum(){ cout<<\"num:\"<<num<<endl; }\n};\nclass Reader{ public: void Borrow(Book& b){ b.Borrowed(); } };\nvoid main(){ Reader r; Book b; r.Borrow(b); b.ShowNum(); }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Book{\n    int num;\npublic:\n    Book(int n=10){ num=n; }\n    void Borrowed(){ num--; }\n    void ShowNum(){ cout<<\"num:\"<<num<<endl; }\n};\nclass Reader{ public: void Borrow(Book& b){ b.Borrowed(); } };\nvoid main(){ Reader r; Book b; r.Borrow(b); b.ShowNum(); }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Book{\n    int num;\npublic:\n    Book(int n=10){ num=n; }\n    void Borrowed(){ num--; }\n    void ShowNum(){ cout<<\"num:\"<<num<<endl; }\n};\nclass Reader{ public: void Borrow(Book& b){ b.Borrowed(); } };\nvoid main(){ Reader r; Book b; r.Borrow(b); b.ShowNum(); }"
+   ],
+   "kps": [
+    "K13",
+    "K09"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "23C-P02",
+   "year": "23",
+   "paper": "C",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 2,
+   "score": 14,
+   "stem": "定义抽象 Person（`Train()`），派生 Athlete、Staff，动态创建体现运行时多态，无法实例化 Person。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Person{ public: virtual void Train()=0; };\nclass Athlete:public Person{ public: void Train(){ cout<<\"Athlete Train.\"<<endl; } };\nclass Staff:public Person{ public: void Train(){ cout<<\"Staff Train.\"<<endl; } };\nvoid main(){ Person* p;\n    p=new Athlete; p->Train(); delete p;\n    p=new Staff; p->Train(); delete p; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Person{ public: virtual void Train()=0; };\nclass Athlete:public Person{ public: void Train(){ cout<<\"Athlete Train.\"<<endl; } };\nclass Staff:public Person{ public: void Train(){ cout<<\"Staff Train.\"<<endl; } };\nvoid main(){ Person* p;\n    p=new Athlete; p->Train(); delete p;\n    p=new Staff; p->Train(); delete p; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Person{ public: virtual void Train()=0; };\nclass Athlete:public Person{ public: void Train(){ cout<<\"Athlete Train.\"<<endl; } };\nclass Staff:public Person{ public: void Train(){ cout<<\"Staff Train.\"<<endl; } };\nvoid main(){ Person* p;\n    p=new Athlete; p->Train(); delete p;\n    p=new Staff; p->Train(); delete p; }"
+   ],
+   "kps": [
+    "K32",
+    "K31"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "23C-P03",
+   "year": "23",
+   "paper": "C",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 3,
+   "score": 14,
+   "stem": "定义复数类 Complex，友元重载 `+` 与 `-`；main 测试。 ### 5.2 2024 年试卷（3 题/卷，共 9 题）",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Complex{\n    float real,imag;\npublic:\n    Complex(float r=0.0,float i=0.0){ real=r; imag=i; }\n    friend Complex operator+(Complex,Complex);\n    friend Complex operator-(Complex,Complex);\n};\nComplex operator+(Complex c1,Complex c2){ return Complex(c1.real+c2.real,c1.imag+c2.imag); }\nComplex operator-(Complex c1,Complex c2){ return Complex(c1.real-c2.real,c1.imag-c2.imag); }\nvoid main(){ Complex C1(1.1,2.2),C2(3.3,4.4),C3,C4; C3=C1+C2; C4=C1-C2; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Complex{\n    float real,imag;\npublic:\n    Complex(float r=0.0,float i=0.0){ real=r; imag=i; }\n    friend Complex operator+(Complex,Complex);\n    friend Complex operator-(Complex,Complex);\n};\nComplex operator+(Complex c1,Complex c2){ return Complex(c1.real+c2.real,c1.imag+c2.imag); }\nComplex operator-(Complex c1,Complex c2){ return Complex(c1.real-c2.real,c1.imag-c2.imag); }\nvoid main(){ Complex C1(1.1,2.2),C2(3.3,4.4),C3,C4; C3=C1+C2; C4=C1-C2; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Complex{\n    float real,imag;\npublic:\n    Complex(float r=0.0,float i=0.0){ real=r; imag=i; }\n    friend Complex operator+(Complex,Complex);\n    friend Complex operator-(Complex,Complex);\n};\nComplex operator+(Complex c1,Complex c2){ return Complex(c1.real+c2.real,c1.imag+c2.imag); }\nComplex operator-(Complex c1,Complex c2){ return Complex(c1.real-c2.real,c1.imag-c2.imag); }\nvoid main(){ Complex C1(1.1,2.2),C2(3.3,4.4),C3,C4; C3=C1+C2; C4=C1-C2; }"
+   ],
+   "kps": [
+    "K36"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "24A-P01",
+   "year": "24",
+   "paper": "A",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 1,
+   "score": 10,
+   "stem": "设计 Test 类，使测试程序 `Test x; x.initx(50,20); x.printx();` 输出 `50*20=1000`。",
+   "options": {},
+   "answer": "class Test{\n    int x,y;\npublic:\n    void initx(int a,int b){ x=a; y=b; }\n    void printx(){ cout<<x<<\"*\"<<y<<\"=\"<<x*y<<endl; }\n};",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "class Test{\n    int x,y;\npublic:\n    void initx(int a,int b){ x=a; y=b; }\n    void printx(){ cout<<x<<\"*\"<<y<<\"=\"<<x*y<<endl; }\n};",
+   "codes": [
+    "class Test{\n    int x,y;\npublic:\n    void initx(int a,int b){ x=a; y=b; }\n    void printx(){ cout<<x<<\"*\"<<y<<\"=\"<<x*y<<endl; }\n};"
+   ],
+   "kps": [
+    "K11",
+    "K13"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "24A-P02",
+   "year": "24",
+   "paper": "A",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 2,
+   "score": 10,
+   "stem": "将求数组最小元素的 `int min(int[],int)`、`double min(double[],int)` 设计为函数模板并写 main 测试。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\ntemplate<class T> T min(T a[],int n){\n    T minValue=a[0];\n    for(int i=1;i<n;i++) if(minValue>a[i]) minValue=a[i];\n    return minValue;\n}\nint main(){ int a[]={1,3,0,2,7,6,4,5,2}; double b[]={1.2,-3.4,6.8,9,8};\n    cout<<min(a,9)<<endl; cout<<min(b,4)<<endl; return 0; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\ntemplate<class T> T min(T a[],int n){\n    T minValue=a[0];\n    for(int i=1;i<n;i++) if(minValue>a[i]) minValue=a[i];\n    return minValue;\n}\nint main(){ int a[]={1,3,0,2,7,6,4,5,2}; double b[]={1.2,-3.4,6.8,9,8};\n    cout<<min(a,9)<<endl; cout<<min(b,4)<<endl; return 0; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\ntemplate<class T> T min(T a[],int n){\n    T minValue=a[0];\n    for(int i=1;i<n;i++) if(minValue>a[i]) minValue=a[i];\n    return minValue;\n}\nint main(){ int a[]={1,3,0,2,7,6,4,5,2}; double b[]={1.2,-3.4,6.8,9,8};\n    cout<<min(a,9)<<endl; cout<<min(b,4)<<endl; return 0; }"
+   ],
+   "kps": [
+    "K41"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "24A-P03",
+   "year": "24",
+   "paper": "A",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 3,
+   "score": 15,
+   "stem": "声明抽象类 Shape，派生 Circle、Rectangle，虚函数 area 求面积，全局函数 printArea 输出二者面积。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Shape{ public: virtual double area() const=0; };\nclass Circle:public Shape{\n    double radius;\npublic: Circle(double r):radius(r){}\n    double area() const{ return 3.14159*radius*radius; } };\nclass Rectangle:public Shape{\n    double width,height;\npublic: Rectangle(double w,double h):width(w),height(h){}\n    double area() const{ return width*height; } };\nvoid printArea(Shape& s){ cout<<s.area()<<endl; }\nint main(){ Circle circle(1); cout<<\"圆面积为：\"; printArea(circle);\n    Rectangle rectangle(2,3); cout<<\"矩形面积为：\"; printArea(rectangle); return 0; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Shape{ public: virtual double area() const=0; };\nclass Circle:public Shape{\n    double radius;\npublic: Circle(double r):radius(r){}\n    double area() const{ return 3.14159*radius*radius; } };\nclass Rectangle:public Shape{\n    double width,height;\npublic: Rectangle(double w,double h):width(w),height(h){}\n    double area() const{ return width*height; } };\nvoid printArea(Shape& s){ cout<<s.area()<<endl; }\nint main(){ Circle circle(1); cout<<\"圆面积为：\"; printArea(circle);\n    Rectangle rectangle(2,3); cout<<\"矩形面积为：\"; printArea(rectangle); return 0; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Shape{ public: virtual double area() const=0; };\nclass Circle:public Shape{\n    double radius;\npublic: Circle(double r):radius(r){}\n    double area() const{ return 3.14159*radius*radius; } };\nclass Rectangle:public Shape{\n    double width,height;\npublic: Rectangle(double w,double h):width(w),height(h){}\n    double area() const{ return width*height; } };\nvoid printArea(Shape& s){ cout<<s.area()<<endl; }\nint main(){ Circle circle(1); cout<<\"圆面积为：\"; printArea(circle);\n    Rectangle rectangle(2,3); cout<<\"矩形面积为：\"; printArea(rectangle); return 0; }"
+   ],
+   "kps": [
+    "K32",
+    "K31"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "24B-P01",
+   "year": "24",
+   "paper": "B",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 1,
+   "score": 10,
+   "stem": "将求数组最大元素的函数设计成函数模板 max 并写 main 测试。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\ntemplate<class T> T max(T a[],int n){\n    T maxValue=a[0];\n    for(int i=1;i<n;i++) if(maxValue<a[i]) maxValue=a[i];\n    return maxValue;\n}\nint main(){ int a[]={1,3,0,2,7,6,4,5,2}; double b[]={1.2,-3.4,6.8,9.5,8};\n    cout<<max(a,9)<<endl; cout<<max(b,4)<<endl; return 0; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\ntemplate<class T> T max(T a[],int n){\n    T maxValue=a[0];\n    for(int i=1;i<n;i++) if(maxValue<a[i]) maxValue=a[i];\n    return maxValue;\n}\nint main(){ int a[]={1,3,0,2,7,6,4,5,2}; double b[]={1.2,-3.4,6.8,9.5,8};\n    cout<<max(a,9)<<endl; cout<<max(b,4)<<endl; return 0; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\ntemplate<class T> T max(T a[],int n){\n    T maxValue=a[0];\n    for(int i=1;i<n;i++) if(maxValue<a[i]) maxValue=a[i];\n    return maxValue;\n}\nint main(){ int a[]={1,3,0,2,7,6,4,5,2}; double b[]={1.2,-3.4,6.8,9.5,8};\n    cout<<max(a,9)<<endl; cout<<max(b,4)<<endl; return 0; }"
+   ],
+   "kps": [
+    "K41"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "24B-P02",
+   "year": "24",
+   "paper": "B",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 2,
+   "score": 10,
+   "stem": "设计 Exam 类，使 `Exam e; e.newx(20,30); e.output();` 输出 `20+30=50`。",
+   "options": {},
+   "answer": "class Exam{\n    int x,y;\npublic:\n    void newx(int a,int b){ x=a; y=b; }\n    void output(){ cout<<x<<\"+\"<<y<<\"=\"<<x+y<<endl; }\n};",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "class Exam{\n    int x,y;\npublic:\n    void newx(int a,int b){ x=a; y=b; }\n    void output(){ cout<<x<<\"+\"<<y<<\"=\"<<x+y<<endl; }\n};",
+   "codes": [
+    "class Exam{\n    int x,y;\npublic:\n    void newx(int a,int b){ x=a; y=b; }\n    void output(){ cout<<x<<\"+\"<<y<<\"=\"<<x+y<<endl; }\n};"
+   ],
+   "kps": [
+    "K11",
+    "K13"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "24B-P03",
+   "year": "24",
+   "paper": "B",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 3,
+   "score": 15,
+   "stem": "声明抽象类 Shape，派生 Circle、Triangle，虚函数 area 求面积，全局函数 printArea 输出面积。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\nclass Shape{ public: virtual double area() const=0; };\nclass Circle:public Shape{\n    double radius;\npublic: Circle(double r):radius(r){}\n    double area() const{ return 3.14159*radius*radius; } };\nclass Triangle:public Shape{\n    double width,height;\npublic: Triangle(double w,double h):width(w),height(h){}\n    double area() const{ return 0.5*width*height; } };\nvoid printArea(Shape& s){ cout<<s.area()<<endl; }\nint main(){ Circle circle(1); cout<<\"圆面积为：\"; printArea(circle);\n    Triangle triangle(4,5); cout<<\"三角形的面积为：\"; printArea(triangle); return 0; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\nclass Shape{ public: virtual double area() const=0; };\nclass Circle:public Shape{\n    double radius;\npublic: Circle(double r):radius(r){}\n    double area() const{ return 3.14159*radius*radius; } };\nclass Triangle:public Shape{\n    double width,height;\npublic: Triangle(double w,double h):width(w),height(h){}\n    double area() const{ return 0.5*width*height; } };\nvoid printArea(Shape& s){ cout<<s.area()<<endl; }\nint main(){ Circle circle(1); cout<<\"圆面积为：\"; printArea(circle);\n    Triangle triangle(4,5); cout<<\"三角形的面积为：\"; printArea(triangle); return 0; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\nclass Shape{ public: virtual double area() const=0; };\nclass Circle:public Shape{\n    double radius;\npublic: Circle(double r):radius(r){}\n    double area() const{ return 3.14159*radius*radius; } };\nclass Triangle:public Shape{\n    double width,height;\npublic: Triangle(double w,double h):width(w),height(h){}\n    double area() const{ return 0.5*width*height; } };\nvoid printArea(Shape& s){ cout<<s.area()<<endl; }\nint main(){ Circle circle(1); cout<<\"圆面积为：\"; printArea(circle);\n    Triangle triangle(4,5); cout<<\"三角形的面积为：\"; printArea(triangle); return 0; }"
+   ],
+   "kps": [
+    "K32",
+    "K31"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "24C-P01",
+   "year": "24",
+   "paper": "C",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 1,
+   "score": 10,
+   "stem": "设计 Program 类，使 `Program p; p.comp(5,2,3); p.put();` 输出 `5*2*3=30`。",
+   "options": {},
+   "answer": "class Program{\n    int x,y,z;\npublic:\n    void comp(int a,int b,int c){ x=a; y=b; z=c; }\n    void put(){ cout<<x<<\"*\"<<y<<\"*\"<<z<<\"=\"<<x*y*z<<endl; }\n};",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "class Program{\n    int x,y,z;\npublic:\n    void comp(int a,int b,int c){ x=a; y=b; z=c; }\n    void put(){ cout<<x<<\"*\"<<y<<\"*\"<<z<<\"=\"<<x*y*z<<endl; }\n};",
+   "codes": [
+    "class Program{\n    int x,y,z;\npublic:\n    void comp(int a,int b,int c){ x=a; y=b; z=c; }\n    void put(){ cout<<x<<\"*\"<<y<<\"*\"<<z<<\"=\"<<x*y*z<<endl; }\n};"
+   ],
+   "kps": [
+    "K11",
+    "K13"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "24C-P02",
+   "year": "24",
+   "paper": "C",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 2,
+   "score": 10,
+   "stem": "将交换两个不同类型数据的 swap 设计成函数模板并测试。",
+   "options": {},
+   "answer": "#include<iostream>\nusing namespace std;\ntemplate<class T1,class T2> void swap(T1& a,T2& b){ T1 t; t=a; a=b; b=t; }\nint main(){ int a=1; double b=2,c=3.1; float d=4;\n    swap(a,b); cout<<a<<\" \"<<b<<endl;\n    swap(c,d); cout<<c<<\" \"<<d<<endl; return 0; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<iostream>\nusing namespace std;\ntemplate<class T1,class T2> void swap(T1& a,T2& b){ T1 t; t=a; a=b; b=t; }\nint main(){ int a=1; double b=2,c=3.1; float d=4;\n    swap(a,b); cout<<a<<\" \"<<b<<endl;\n    swap(c,d); cout<<c<<\" \"<<d<<endl; return 0; }",
+   "codes": [
+    "#include<iostream>\nusing namespace std;\ntemplate<class T1,class T2> void swap(T1& a,T2& b){ T1 t; t=a; a=b; b=t; }\nint main(){ int a=1; double b=2,c=3.1; float d=4;\n    swap(a,b); cout<<a<<\" \"<<b<<endl;\n    swap(c,d); cout<<c<<\" \"<<d<<endl; return 0; }"
+   ],
+   "kps": [
+    "K41",
+    "K06"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "24C-P03",
+   "year": "24",
+   "paper": "C",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 3,
+   "score": 15,
+   "stem": "定义 student 类（姓名、年龄，set/get 与构造函数），gradute 类继承 student 并增加导师及 setTutor/getTutor，main 测试。 ### 5.3 2025 年试卷（3 题/卷，共 6 题）",
+   "options": {},
+   "answer": "#include<string>\n#include<iostream>\nusing namespace std;\nclass Student{\n    string name; int age;\npublic:\n    Student(string n,int a){ name=n; age=a; }\n    void setName(string n){ name=n; } string getName(){ return name; }\n    void setAge(int a){ age=a; } int getAge(){ return age; }\n};\nclass Gradute:public Student{\n    string tutor;\npublic:\n    Gradute(string n,int a,string s):Student(n,a){ tutor=s; }\n    void setTutor(string s){ tutor=s; } string getTutor(){ return tutor; }\n};\nint main(){ Student stu(\"李明\",18); Gradute gra(\"王芳\",20,\"赵明\");\n    cout<<stu.getName()<<\",\"<<stu.getAge()<<endl;\n    cout<<gra.getName()<<\",\"<<gra.getAge()<<\",\"<<gra.getTutor()<<endl; return 0; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include<string>\n#include<iostream>\nusing namespace std;\nclass Student{\n    string name; int age;\npublic:\n    Student(string n,int a){ name=n; age=a; }\n    void setName(string n){ name=n; } string getName(){ return name; }\n    void setAge(int a){ age=a; } int getAge(){ return age; }\n};\nclass Gradute:public Student{\n    string tutor;\npublic:\n    Gradute(string n,int a,string s):Student(n,a){ tutor=s; }\n    void setTutor(string s){ tutor=s; } string getTutor(){ return tutor; }\n};\nint main(){ Student stu(\"李明\",18); Gradute gra(\"王芳\",20,\"赵明\");\n    cout<<stu.getName()<<\",\"<<stu.getAge()<<endl;\n    cout<<gra.getName()<<\",\"<<gra.getAge()<<\",\"<<gra.getTutor()<<endl; return 0; }",
+   "codes": [
+    "#include<string>\n#include<iostream>\nusing namespace std;\nclass Student{\n    string name; int age;\npublic:\n    Student(string n,int a){ name=n; age=a; }\n    void setName(string n){ name=n; } string getName(){ return name; }\n    void setAge(int a){ age=a; } int getAge(){ return age; }\n};\nclass Gradute:public Student{\n    string tutor;\npublic:\n    Gradute(string n,int a,string s):Student(n,a){ tutor=s; }\n    void setTutor(string s){ tutor=s; } string getTutor(){ return tutor; }\n};\nint main(){ Student stu(\"李明\",18); Gradute gra(\"王芳\",20,\"赵明\");\n    cout<<stu.getName()<<\",\"<<stu.getAge()<<endl;\n    cout<<gra.getName()<<\",\"<<gra.getAge()<<\",\"<<gra.getTutor()<<endl; return 0; }"
+   ],
+   "kps": [
+    "K20",
+    "K23",
+    "K13"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "25A-P01",
+   "year": "25",
+   "paper": "A",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 1,
+   "score": 12,
+   "stem": "设计函数模板 CountGreater（求数组中大于 e 的元素个数），并写 main 测试 int/double/string 三种类型。",
+   "options": {},
+   "answer": "#include <iostream>\n#include<string>\nusing namespace std;\ntemplate<class T> int CountGreater(T a[],int n,T e){\n    int result=0;\n    for(int i=0;i<n;i++) if(a[i]>e) result++;\n    return result;\n}\nint main(){ int a1[]={1,5,77,-12,3,-8}; double a2[]={1,3.2,8,12.1,9,-1.2,-1.3};\n    string s[4]={\"aaa\",\"bbb\",\"abc\",\"ddd\"}; string str=\"ab\";\n    cout<<CountGreater(a1,6,3)<<\",\"<<CountGreater(a2,7,1.1)\n        <<\",\"<<CountGreater(s,4,str)<<endl;\n    return 0; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include <iostream>\n#include<string>\nusing namespace std;\ntemplate<class T> int CountGreater(T a[],int n,T e){\n    int result=0;\n    for(int i=0;i<n;i++) if(a[i]>e) result++;\n    return result;\n}\nint main(){ int a1[]={1,5,77,-12,3,-8}; double a2[]={1,3.2,8,12.1,9,-1.2,-1.3};\n    string s[4]={\"aaa\",\"bbb\",\"abc\",\"ddd\"}; string str=\"ab\";\n    cout<<CountGreater(a1,6,3)<<\",\"<<CountGreater(a2,7,1.1)\n        <<\",\"<<CountGreater(s,4,str)<<endl;\n    return 0; }",
+   "codes": [
+    "#include <iostream>\n#include<string>\nusing namespace std;\ntemplate<class T> int CountGreater(T a[],int n,T e){\n    int result=0;\n    for(int i=0;i<n;i++) if(a[i]>e) result++;\n    return result;\n}\nint main(){ int a1[]={1,5,77,-12,3,-8}; double a2[]={1,3.2,8,12.1,9,-1.2,-1.3};\n    string s[4]={\"aaa\",\"bbb\",\"abc\",\"ddd\"}; string str=\"ab\";\n    cout<<CountGreater(a1,6,3)<<\",\"<<CountGreater(a2,7,1.1)\n        <<\",\"<<CountGreater(s,4,str)<<endl;\n    return 0; }"
+   ],
+   "kps": [
+    "K41"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "25A-P02",
+   "year": "25",
+   "paper": "A",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 2,
+   "score": 12,
+   "stem": "定义动物基类 Animal（纯虚函数 `Eat()`），派生 Lion、Sheep 实现 Eat，main 测试并体现运行时多态。",
+   "options": {},
+   "answer": "#include <iostream>\nusing namespace std;\nclass Animal{ public: virtual void Eat()=0; };\nclass Lion:public Animal{ public: void Eat(){ cout<<\"我是狮子，我吃肉。\\n\"; } };\nclass Sheep:public Animal{ public: void Eat(){ cout<<\"我是羊，我吃草。\\n\"; } };\nvoid main(){ Animal *p; Lion t; Sheep s; p=&t; p->Eat(); p=&s; p->Eat(); }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include <iostream>\nusing namespace std;\nclass Animal{ public: virtual void Eat()=0; };\nclass Lion:public Animal{ public: void Eat(){ cout<<\"我是狮子，我吃肉。\\n\"; } };\nclass Sheep:public Animal{ public: void Eat(){ cout<<\"我是羊，我吃草。\\n\"; } };\nvoid main(){ Animal *p; Lion t; Sheep s; p=&t; p->Eat(); p=&s; p->Eat(); }",
+   "codes": [
+    "#include <iostream>\nusing namespace std;\nclass Animal{ public: virtual void Eat()=0; };\nclass Lion:public Animal{ public: void Eat(){ cout<<\"我是狮子，我吃肉。\\n\"; } };\nclass Sheep:public Animal{ public: void Eat(){ cout<<\"我是羊，我吃草。\\n\"; } };\nvoid main(){ Animal *p; Lion t; Sheep s; p=&t; p->Eat(); p=&s; p->Eat(); }"
+   ],
+   "kps": [
+    "K32",
+    "K31"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "25A-P03",
+   "year": "25",
+   "paper": "A",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 3,
+   "score": 15,
+   "stem": "定义人民币类 RMB（unsigned int yuan、jf∈[0,99]），成员运算符 `+`、显示函数、两参数构造函数；友元重载前自增 `++`；main 测试。",
+   "options": {},
+   "answer": "#include <iostream>\nusing namespace std;\nclass RMB{\n    unsigned int yuan,jf;\npublic:\n    RMB(unsigned int a=0,unsigned int b=0){ yuan=a; jf=b;\n        while(jf>=100){ yuan++; jf-=100; } }\n    void Show(){ cout<<yuan+jf/100.0<<endl; }\n    RMB operator+(RMB& d2){ RMB r; r.yuan=yuan+d2.yuan; r.jf=jf+d2.jf;\n        while(r.jf>=100){ r.yuan++; r.jf-=100; } return r; }\n    friend RMB& operator++(RMB& r);\n};\nRMB& operator++(RMB& r){ r.jf++; if(r.jf>=100){ r.yuan++; r.jf-=100; } return r; }\nint main(){ RMB r,r1(3,52),r2(7,49); r=r1+r2; r.Show(); ++r; r.Show(); return 1; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include <iostream>\nusing namespace std;\nclass RMB{\n    unsigned int yuan,jf;\npublic:\n    RMB(unsigned int a=0,unsigned int b=0){ yuan=a; jf=b;\n        while(jf>=100){ yuan++; jf-=100; } }\n    void Show(){ cout<<yuan+jf/100.0<<endl; }\n    RMB operator+(RMB& d2){ RMB r; r.yuan=yuan+d2.yuan; r.jf=jf+d2.jf;\n        while(r.jf>=100){ r.yuan++; r.jf-=100; } return r; }\n    friend RMB& operator++(RMB& r);\n};\nRMB& operator++(RMB& r){ r.jf++; if(r.jf>=100){ r.yuan++; r.jf-=100; } return r; }\nint main(){ RMB r,r1(3,52),r2(7,49); r=r1+r2; r.Show(); ++r; r.Show(); return 1; }",
+   "codes": [
+    "#include <iostream>\nusing namespace std;\nclass RMB{\n    unsigned int yuan,jf;\npublic:\n    RMB(unsigned int a=0,unsigned int b=0){ yuan=a; jf=b;\n        while(jf>=100){ yuan++; jf-=100; } }\n    void Show(){ cout<<yuan+jf/100.0<<endl; }\n    RMB operator+(RMB& d2){ RMB r; r.yuan=yuan+d2.yuan; r.jf=jf+d2.jf;\n        while(r.jf>=100){ r.yuan++; r.jf-=100; } return r; }\n    friend RMB& operator++(RMB& r);\n};\nRMB& operator++(RMB& r){ r.jf++; if(r.jf>=100){ r.yuan++; r.jf-=100; } return r; }\nint main(){ RMB r,r1(3,52),r2(7,49); r=r1+r2; r.Show(); ++r; r.Show(); return 1; }"
+   ],
+   "kps": [
+    "K40",
+    "K37",
+    "K21"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "25B-P01",
+   "year": "25",
+   "paper": "B",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 1,
+   "score": 12,
+   "stem": "定义动物基类 Animal（纯虚函数 `Speak()`），派生 Cat、Sheep 输出拟声词，main 测试并体现运行时多态。",
+   "options": {},
+   "answer": "#include <iostream>\nusing namespace std;\nclass Animal{ public: virtual void Speak()=0; };\nclass Cat:public Animal{ public: void Speak(){ cout<<\"我是猫，喵喵喵。\\n\"; } };\nclass Sheep:public Animal{ public: void Speak(){ cout<<\"我是羊，咩咩咩。\\n\"; } };\nvoid main(){ Animal *p; Cat t; Sheep s; p=&t; p->Speak(); p=&s; p->Speak(); }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include <iostream>\nusing namespace std;\nclass Animal{ public: virtual void Speak()=0; };\nclass Cat:public Animal{ public: void Speak(){ cout<<\"我是猫，喵喵喵。\\n\"; } };\nclass Sheep:public Animal{ public: void Speak(){ cout<<\"我是羊，咩咩咩。\\n\"; } };\nvoid main(){ Animal *p; Cat t; Sheep s; p=&t; p->Speak(); p=&s; p->Speak(); }",
+   "codes": [
+    "#include <iostream>\nusing namespace std;\nclass Animal{ public: virtual void Speak()=0; };\nclass Cat:public Animal{ public: void Speak(){ cout<<\"我是猫，喵喵喵。\\n\"; } };\nclass Sheep:public Animal{ public: void Speak(){ cout<<\"我是羊，咩咩咩。\\n\"; } };\nvoid main(){ Animal *p; Cat t; Sheep s; p=&t; p->Speak(); p=&s; p->Speak(); }"
+   ],
+   "kps": [
+    "K32",
+    "K31"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "25B-P02",
+   "year": "25",
+   "paper": "B",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 2,
+   "score": 12,
+   "stem": "设计函数模板 CountSmaller（求数组中小于 e 的元素个数），并写 main 测试 int/double/string 三种类型。",
+   "options": {},
+   "answer": "#include <iostream>\n#include<string>\nusing namespace std;\ntemplate<class T> int CountSmaller(T a[],int n,T e){\n    int result=0;\n    for(int i=0;i<n;i++) if(a[i]<e) result++;\n    return result;\n}\nint main(){ int a1[]={1,5,77,-12,3,-8}; double a2[]={1,3.2,8,12.1,9,-1.2,-1.3};\n    string s[4]={\"aaa\",\"bbb\",\"abc\",\"ddd\"}; string str=\"ab\";\n    cout<<CountSmaller(a1,6,3)<<\",\"<<CountSmaller(a2,7,1.1)\n        <<\",\"<<CountSmaller(s,4,str)<<endl;\n    return 0; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include <iostream>\n#include<string>\nusing namespace std;\ntemplate<class T> int CountSmaller(T a[],int n,T e){\n    int result=0;\n    for(int i=0;i<n;i++) if(a[i]<e) result++;\n    return result;\n}\nint main(){ int a1[]={1,5,77,-12,3,-8}; double a2[]={1,3.2,8,12.1,9,-1.2,-1.3};\n    string s[4]={\"aaa\",\"bbb\",\"abc\",\"ddd\"}; string str=\"ab\";\n    cout<<CountSmaller(a1,6,3)<<\",\"<<CountSmaller(a2,7,1.1)\n        <<\",\"<<CountSmaller(s,4,str)<<endl;\n    return 0; }",
+   "codes": [
+    "#include <iostream>\n#include<string>\nusing namespace std;\ntemplate<class T> int CountSmaller(T a[],int n,T e){\n    int result=0;\n    for(int i=0;i<n;i++) if(a[i]<e) result++;\n    return result;\n}\nint main(){ int a1[]={1,5,77,-12,3,-8}; double a2[]={1,3.2,8,12.1,9,-1.2,-1.3};\n    string s[4]={\"aaa\",\"bbb\",\"abc\",\"ddd\"}; string str=\"ab\";\n    cout<<CountSmaller(a1,6,3)<<\",\"<<CountSmaller(a2,7,1.1)\n        <<\",\"<<CountSmaller(s,4,str)<<endl;\n    return 0; }"
+   ],
+   "kps": [
+    "K41"
+   ],
+   "stars": 5
+  },
+  {
+   "id": "25B-P03",
+   "year": "25",
+   "paper": "B",
+   "type": "P",
+   "typeName": "程序设计题",
+   "num": 3,
+   "score": 15,
+   "stem": "定义人民币类 RMB（unsigned int yuan、jf∈[0,99]），成员函数重载前自增 `++`、显示函数、两参数构造函数；友元重载运算符 `+`；main 测试。 --- > 本分类集所有题目编号与《C++知识点清单》中的“真题出现情况”字段一一对应，可双向检索。",
+   "options": {},
+   "answer": "#include <iostream>\nusing namespace std;\nclass RMB{\n    unsigned int yuan,jf;\npublic:\n    RMB(unsigned int a=0,unsigned int b=0){ yuan=a; jf=b;\n        while(jf>=100){ yuan++; jf-=100; } }\n    void Show(){ cout<<yuan+jf/100.0<<endl; }\n    RMB& operator++(){ jf++; if(jf>=100){ yuan++; jf-=100; } return *this; }\n    friend RMB operator+(RMB& d1,RMB& d2);\n};\nRMB operator+(RMB& d1,RMB& d2){ RMB r; r.yuan=d1.yuan+d2.yuan; r.jf=d1.jf+d2.jf;\n    while(r.jf>=100){ r.yuan++; r.jf-=100; } return r; }\nint main(){ RMB r,r1(3,32),r2(7,49); r=r1+r2; r.Show(); ++r; r.Show(); return 1; }",
+   "explanation": "参考实现如上；本题为综合编码题，需在本地或在线编译器运行验证。",
+   "code": "#include <iostream>\nusing namespace std;\nclass RMB{\n    unsigned int yuan,jf;\npublic:\n    RMB(unsigned int a=0,unsigned int b=0){ yuan=a; jf=b;\n        while(jf>=100){ yuan++; jf-=100; } }\n    void Show(){ cout<<yuan+jf/100.0<<endl; }\n    RMB& operator++(){ jf++; if(jf>=100){ yuan++; jf-=100; } return *this; }\n    friend RMB operator+(RMB& d1,RMB& d2);\n};\nRMB operator+(RMB& d1,RMB& d2){ RMB r; r.yuan=d1.yuan+d2.yuan; r.jf=d1.jf+d2.jf;\n    while(r.jf>=100){ r.yuan++; r.jf-=100; } return r; }\nint main(){ RMB r,r1(3,32),r2(7,49); r=r1+r2; r.Show(); ++r; r.Show(); return 1; }",
+   "codes": [
+    "#include <iostream>\nusing namespace std;\nclass RMB{\n    unsigned int yuan,jf;\npublic:\n    RMB(unsigned int a=0,unsigned int b=0){ yuan=a; jf=b;\n        while(jf>=100){ yuan++; jf-=100; } }\n    void Show(){ cout<<yuan+jf/100.0<<endl; }\n    RMB& operator++(){ jf++; if(jf>=100){ yuan++; jf-=100; } return *this; }\n    friend RMB operator+(RMB& d1,RMB& d2);\n};\nRMB operator+(RMB& d1,RMB& d2){ RMB r; r.yuan=d1.yuan+d2.yuan; r.jf=d1.jf+d2.jf;\n    while(r.jf>=100){ r.yuan++; r.jf-=100; } return r; }\nint main(){ RMB r,r1(3,32),r2(7,49); r=r1+r2; r.Show(); ++r; r.Show(); return 1; }"
+   ],
+   "kps": [
+    "K40",
+    "K37",
+    "K21"
+   ],
+   "stars": 5
+  }
+ ]
+}

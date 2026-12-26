@@ -4,14 +4,18 @@
 
 import { rm, mkdir, cp, readdir, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
+import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
 
 // 需要发布的条目：文件按原路径复制，目录整棵复制
-const ENTRIES = ['index.html', 'assets', 'icons', 'manifest.webmanifest', 'sw.js'];
+// exam/ 为双主线版入口（新版）；根目录 index.html 保留作原版对照
+const ENTRIES = ['index.html', 'assets', 'icons', 'manifest.webmanifest', 'sw.js', 'exam'];
+
+// 不发布的条目：题库与考点映射已内嵌在 exam/index.html，发布目录不依赖运行时读取
+const EXCLUDES = new Set(['exam/data']);
 
 async function walk(dir, base = dir) {
   const out = [];
@@ -38,7 +42,10 @@ async function main() {
       missing.push(name);
       continue;
     }
-    await cp(src, join(DIST, name), { recursive: true });
+    await cp(src, join(DIST, name), {
+      recursive: true,
+      filter: (from) => !EXCLUDES.has(relative(ROOT, from).replaceAll('\\', '/')),
+    });
   }
 
   if (missing.length) {
